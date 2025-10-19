@@ -1,1 +1,89 @@
+[
+  {
+    "image_url": "https://images.pexels.com/photos/2922646/pexels-photo-2922646.jpeg",
+    "caption": "Cung đường đèo Hà Giang",
+    "tags": ["cây cối", "đường đèo", "hà giang"],
+    "uploaded_at": "2025-10-15T14:15:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/2831299/pexels-photo-2831299.jpeg",
+    "caption": "Bản làng Hà Giang",
+    "tags": ["ruộng bậc thang", "bản làng", "hà giang"],
+    "is_featured": true,
+    "uploaded_at": "2025-10-15T14:16:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/2965773/pexels-photo-2965773.jpeg",
+    "caption": "Cánh đồng xanh cây cối Hà Giang",
+    "tags": ["cánh đồng", "cây cối", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/27373859/pexels-photo-27373859.jpeg",
+    "caption": "Cảnh hoàng hôn trên ruộng bậc thang Hà Giang",
+    "tags": ["ruộng bậc thang", "hoàng hôn", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/34199097/pexels-photo-34199097.jpeg",
+    "caption": "Ruộng bậc thang lúc bình minh Hà Giang",
+    "tags": ["ruộng bậc thang", "bình minh", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/34199090/pexels-photo-34199090.jpeg",
+    "caption": "Ruộng bậc thang lúc bình minh Hà Giang",
+    "tags": ["ruộng bậc thang", "bình minh", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/34199083/pexels-photo-34199083.jpeg",
+    "caption": "Ruộng bậc thang lúc bình minh Hà Giang",
+    "tags": ["ruộng bậc thang", "bình minh", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/18701863/pexels-photo-18701863.jpeg",
+    "caption": "Ruộng bậc thang, cánh đồng Hà Giang",
+    "tags": ["ruộng bậc thang", "cánh đồng", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/6874919/pexels-photo-6874919.jpeg",
+    "caption": "Ruộng bậc thang, cánh đồng Hà Giang",
+    "tags": ["ruộng bậc thang", "cánh đồng", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/6874947/pexels-photo-6874947.jpeg",
+    "caption": "Ruộng bậc thang, cánh đồng Hà Giang",
+    "tags": ["ruộng bậc thang", "cánh đồng", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/6872794/pexels-photo-6872794.jpeg",
+    "caption": "Ruộng bậc thang, cánh đồng Hà Giang",
+    "tags": ["ruộng bậc thang", "cánh đồng", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/14035770/pexels-photo-14035770.jpeg",
+    "caption": "Ruộng bậc thang, cánh đồng Hà Giang",
+    "tags": ["ruộng bậc thang", "cánh đồng", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/2153739/pexels-photo-2153739.jpeg",
+    "caption": "Ruộng bậc thang, cánh đồng Hà Giang",
+    "tags": ["ruộng bậc thang", "cánh đồng", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  },
+  {
+    "image_url": "https://images.pexels.com/photos/6129023/pexels-photo-6129023.jpeg",
+    "caption": "Ruộng bậc thang, cánh đồng Hà Giang",
+    "tags": ["ruộng bậc thang", "cánh đồng", "hà giang"],
+    "uploaded_at": "2025-10-15T14:17:00Z"
+  }
 
+  
+]
