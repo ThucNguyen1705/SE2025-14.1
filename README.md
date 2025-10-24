@@ -3,12 +3,9 @@
 > **Text-to-Image AI** — Tạo tranh sơn dầu nghệ thuật từ mô tả văn bản và ảnh thực tế, lấy cảm hứng từ cảnh quan và văn hóa Việt Nam.
 
 ---
+**Trạng thái:** 🔄Thu thập dữ liệu và xây dựng mô hình chuyển đổi 
 
-![Project](https://via.placeholder.com/1200x200?text=SE2025-14.1+-+Vietnamese+Oil+Painting+Generator)
-
-**Trạng thái:** 🔄 Trong tiến trình (Kế hoạch 5 tuần)
-
-**Công nghệ chính:** Stable Diffusion · LoRA/DreamBooth · CLIP · Python · PyTorch · FastAPI/Flask · Docker
+**Công nghệ chính:** Stable Diffusion · CLIP · Python · PyTorch · FastAPI/Flask 
 
 ---
 
