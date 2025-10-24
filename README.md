@@ -173,17 +173,10 @@ Các thành phần chính:
 Trong giai đoạn đầu, trọng tâm của nhóm là xây dựng **bộ dữ liệu chất lượng** làm nền tảng cho mọi cải tiến mô hình. Sử dụng Stable Diffusion làm core cho phép tận dụng cộng đồng và checkpoint sẵn có, đồng thời triển khai LoRA/DreamBooth(dự kiến) để tối ưu phong cách sơn dầu mà không làm mất tính tổng quát.
 
 **Hướng mở rộng:**
-- Thu thập ảnh độ phân giải cao hơn & mở rộng đa dạng địa danh.
-- Thử nghiệm multi-style conditioning (kết hợp nhiều phong cách nghệ thuật).
-- Tối ưu inference (quantization, batching) cho deployment thực tế.
 
 ---
 
 ## Tài liệu & Liên hệ
-- Tài liệu tham khảo: Stable Diffusion repo, papers on diffusion models, FID/KID methodology.
-- Liên hệ nhóm: [email@example.edu] .
 
 ---
-
-**Phiên bản:** 1.1 — Cập nhật giao diện chuyên nghiệp cho báo cáo môn học
 
