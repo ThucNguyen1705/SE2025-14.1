@@ -1,0 +1,897 @@
+[
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/1.jpeg",
+        "caption": "Một khung cảnh yên bình của cây cầu biểu tượng Đà Nẵng phản chiếu trên mặt nước tĩnh lặng lúc hoàng hôn.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941168+00:00",
+        "tags": [
+            "cầu Đà Nẵng",
+            "hoàng hôn",
+            "phản chiếu",
+            "yên bình"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/2.jpeg",
+        "caption": "Cảnh quan thành phố Đà Nẵng nhìn từ trên cao với Cầu Rồng biểu tượng và dòng sông.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941173+00:00",
+        "tags": [
+            "flycam",
+            "Đà Nẵng",
+            "Cầu Rồng",
+            "sông Hàn",
+            "thành phố"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/3.jpeg",
+        "caption": "Một góc nhìn tuyệt đẹp từ trên cao của Cầu Rồng lúc hoàng hôn ở Đà Nẵng, Việt Nam, làm nổi bật cảnh quan thành phố được chiếu sáng.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941178+00:00",
+        "tags": [
+            "flycam",
+            "Cầu Rồng",
+            "hoàng hôn",
+            "Đà Nẵng",
+            "thành phố về đêm"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/4.jpeg",
+        "caption": "Hoàng hôn tuyệt đẹp trên Cầu Rồng được chiếu sáng ở Đà Nẵng, Việt Nam, làm nổi bật cảnh quan thành phố sôi động.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941182+00:00",
+        "tags": [
+            "hoàng hôn",
+            "Cầu Rồng",
+            "Đà Nẵng",
+            "thành phố về đêm"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/5.jpeg",
+        "caption": "Cảnh quan thành phố Đà Nẵng nhìn từ trên cao với đường chân trời đô thị và dòng sông dưới bầu trời nhiều mây.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941192+00:00",
+        "tags": [
+            "flycam",
+            "Đà Nẵng",
+            "thành phố",
+            "sông Hàn",
+            "mây"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/6.jpeg",
+        "caption": "Cầu Vàng ở Đà Nẵng được nâng đỡ bởi đôi bàn tay đá khổng lồ, một địa điểm thu hút khách du lịch nổi tiếng.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941200+00:00",
+        "tags": [
+            "Cầu Vàng",
+            "Bà Nà Hills",
+            "Đà Nẵng",
+            "kiến trúc",
+            "du lịch"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/7.jpeg",
+        "caption": "Hoàng hôn đẹp trên cây cầu ở Đà Nẵng, Việt Nam với đường chân trời thành phố.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941217+00:00",
+        "tags": [
+            "hoàng hôn",
+            "cầu",
+            "Đà Nẵng",
+            "thành phố",
+            "phong cảnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/8.jpeg",
+        "caption": "Cảnh quan tuyệt đẹp từ trên cao của Vịnh Đà Nẵng, Việt Nam lúc hoàng hôn với cảnh quan thành phố và núi non.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941222+00:00",
+        "tags": [
+            "flycam",
+            "Vịnh Đà Nẵng",
+            "hoàng hôn",
+            "thành phố",
+            "núi"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/9.jpeg",
+        "caption": "Ảnh chụp từ trên cao tuyệt đẹp của Đà Nẵng với cảnh biển và những tòa nhà chọc trời cao vút, được chụp lúc hoàng hôn.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941226+00:00",
+        "tags": [
+            "flycam",
+            "Đà Nẵng",
+            "biển",
+            "nhà chọc trời",
+            "hoàng hôn"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/10.jpeg",
+        "caption": "Một góc nhìn ngoạn mục từ trên cao của Vịnh Đà Nẵng ở Việt Nam, thể hiện mặt nước thanh bình và những đám mây lúc hoàng hôn.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941230+00:00",
+        "tags": [
+            "flycam",
+            "Vịnh Đà Nẵng",
+            "ngoạn mục",
+            "hoàng hôn",
+            "mây"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/11.jpeg",
+        "caption": "Cảnh quan thành phố và bờ biển Đà Nẵng nhìn từ trên cao lúc hoàng hôn, làm nổi bật cuộc sống đô thị sôi động.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941233+00:00",
+        "tags": [
+            "flycam",
+            "Đà Nẵng",
+            "thành phố",
+            "bờ biển",
+            "hoàng hôn"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/12.jpeg",
+        "caption": "Khám phá địa hình đá của bán đảo Sơn Trà, Đà Nẵng, một thiên đường cho những người yêu thiên nhiên.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941237+00:00",
+        "tags": [
+            "Sơn Trà",
+            "Đà Nẵng",
+            "địa hình đá",
+            "thiên nhiên",
+            "khám phá"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/13.jpeg",
+        "caption": "Bình minh tuyệt đẹp với màu sắc sống động trên bãi biển ở Đà Nẵng, Việt Nam. Hoàn hảo cho cảm hứng du lịch.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941252+00:00",
+        "tags": [
+            "bình minh",
+            "bãi biển",
+            "Đà Nẵng",
+            "màu sắc",
+            "du lịch"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/14.jpeg",
+        "caption": "Cáp treo cảnh đẹp trên những ngọn núi tươi tốt ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941259+00:00",
+        "tags": [
+            "cáp treo",
+            "núi non",
+            "Đà Nẵng",
+            "Bà Nà Hills",
+            "phong cảnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/15.jpeg",
+        "caption": "Cảnh ven biển ấn tượng với bờ đá và bầu trời nhiều mây ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941273+00:00",
+        "tags": [
+            "ven biển",
+            "bờ đá",
+            "mây",
+            "Đà Nẵng",
+            "ấn tượng"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/16.png",
+        "caption": "Các tòa nhà cao tầng ở trung tâm Đà Nẵng với tầm nhìn ra bờ sông và bầu trời trong xanh.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941300+00:00",
+        "tags": [
+            "nhà cao tầng",
+            "trung tâm Đà Nẵng",
+            "bờ sông",
+            "đô thị"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/17.jpeg",
+        "caption": "Cảnh thanh bình của những chiếc thuyền đổ bóng trên nền hoàng hôn tuyệt đẹp trên Vịnh Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941320+00:00",
+        "tags": [
+            "hình bóng",
+            "thuyền",
+            "hoàng hôn",
+            "Vịnh Đà Nẵng",
+            "thanh bình"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/18.jpeg",
+        "caption": "Những chiếc thuyền thúng tre trên bãi biển Đà Nẵng với đường chân trời thành phố và nền biển toàn cảnh.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941331+00:00",
+        "tags": [
+            "thuyền thúng",
+            "bãi biển Đà Nẵng",
+            "đường chân trời",
+            "biển"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/19.jpeg",
+        "caption": "Khám phá Chùa Linh Ứng đầy mê hoặc giữa cây cối xanh tươi ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941339+00:00",
+        "tags": [
+            "Chùa Linh Ứng",
+            "Đà Nẵng",
+            "Sơn Trà",
+            "tâm linh",
+            "kiến trúc"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/20.jpeg",
+        "caption": "Cảnh sương mù của Cầu Vàng biểu tượng với đôi bàn tay đá khổng lồ ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941343+00:00",
+        "tags": [
+            "Cầu Vàng",
+            "sương mù",
+            "Bà Nà Hills",
+            "Đà Nẵng",
+            "biểu tượng"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/21.jpeg",
+        "caption": "Cảnh ấn tượng của Cầu Vàng biểu tượng ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941346+00:00",
+        "tags": [
+            "Cầu Vàng",
+            "Bà Nà Hills",
+            "Đà Nẵng",
+            "ấn tượng",
+            "kiến trúc"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/22.jpeg",
+        "caption": "Cảnh quan thành phố Đà Nẵng với Cầu sông Hàn biểu tượng trên nền hoàng hôn.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941360+00:00",
+        "tags": [
+            "Cầu sông Hàn",
+            "Đà Nẵng",
+            "hoàng hôn",
+            "cảnh quan thành phố"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/23.jpeg",
+        "caption": "Cảnh hoàng hôn tuyệt đẹp của Đà Nẵng với tượng đài biểu tượng và vòng đu quay ở phía sau.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941364+00:00",
+        "tags": [
+            "hoàng hôn",
+            "Đà Nẵng",
+            "vòng đu quay",
+            "Asia Park",
+            "cảnh quan"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/24.jpeg",
+        "caption": "Cảnh chạng vạng đầy bão tố của bãi biển Đà Nẵng với đường chân trời; một cảnh quan ven biển đầy không khí.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941367+00:00",
+        "tags": [
+            "bão tố",
+            "chạng vạng",
+            "bãi biển Đà Nẵng",
+            "đường chân trời",
+            "ven biển"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/25.jpeg",
+        "caption": "Một buổi sáng đi dạo yên bình dọc bãi biển Đà Nẵng với tầm nhìn ra núi non tuyệt đẹp.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941389+00:00",
+        "tags": [
+            "buổi sáng",
+            "đi dạo",
+            "bãi biển Đà Nẵng",
+            "núi non",
+            "yên bình"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/26.jpeg",
+        "caption": "Một con đường quanh co dọc bờ biển Đà Nẵng, được bao quanh bởi cây cối xanh tươi và đồi núi dưới bầu trời trong xanh.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941400+00:00",
+        "tags": [
+            "cung đường ven biển",
+            "Đà Nẵng",
+            "Sơn Trà",
+            "phong cảnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/27.jpeg",
+        "caption": "Cảnh quan núi non xanh tươi tuyệt đẹp với một tòa nhà đơn độc ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941410+00:00",
+        "tags": [
+            "núi non",
+            "phong cảnh",
+            "tòa nhà",
+            "Đà Nẵng",
+            "tuyệt đẹp"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/28.jpeg",
+        "caption": "Cảnh yên tĩnh của một chiếc thuyền đơn độc trên nền đường chân trời Đà Nẵng lúc chạng vạng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941414+00:00",
+        "tags": [
+            "thuyền",
+            "cô đơn",
+            "đường chân trời Đà Nẵng",
+            "chạng vạng",
+            "yên tĩnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/29.jpeg",
+        "caption": "Một cảnh ven biển tuyệt đẹp với bờ đá và đường chân trời của Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941434+00:00",
+        "tags": [
+            "ven biển",
+            "bờ đá",
+            "đường chân trời Đà Nẵng",
+            "phong cảnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/30.jpeg",
+        "caption": "Hoàng hôn tuyệt đẹp trên đại dương ở Đà Nẵng, Việt Nam, với sắc đỏ và cam rực rỡ.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941438+00:00",
+        "tags": [
+            "hoàng hôn",
+            "biển",
+            "Đà Nẵng",
+            "rực rỡ",
+            "phong cảnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/31.jpeg",
+        "caption": "Một chiếc thuyền đánh cá đổ bóng trên nền hoàng hôn rực rỡ ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941442+00:00",
+        "tags": [
+            "thuyền đánh cá",
+            "hình bóng",
+            "hoàng hôn",
+            "Đà Nẵng",
+            "rực rỡ"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/32.jpeg",
+        "caption": "Cảnh sông yên tĩnh ở Đà Nẵng, Việt Nam, có thuyền và cây cọ dưới bầu trời xanh.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941457+00:00",
+        "tags": [
+            "sông Hàn",
+            "thuyền",
+            "cây cọ",
+            "Đà Nẵng",
+            "yên tĩnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/33.jpeg",
+        "caption": "Cảnh hoàng hôn yên tĩnh trên Vịnh Đà Nẵng, Việt Nam với màu sắc rực rỡ phản chiếu trên mặt nước và những ngọn núi đổ bóng.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941469+00:00",
+        "tags": [
+            "hoàng hôn",
+            "Vịnh Đà Nẵng",
+            "phản chiếu",
+            "núi non",
+            "yên tĩnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/34.jpeg",
+        "caption": "Cảnh thanh bình của vịnh Đà Nẵng lúc chạng vạng, trưng bày những chiếc thuyền và mặt nước lặng.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941473+00:00",
+        "tags": [
+            "Vịnh Đà Nẵng",
+            "chạng vạng",
+            "thuyền",
+            "thanh bình"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/35.jpeg",
+        "caption": "Trải nghiệm bình minh yên tĩnh trên mặt nước lặng trên bãi biển ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941476+00:00",
+        "tags": [
+            "bình minh",
+            "bãi biển",
+            "Đà Nẵng",
+            "yên tĩnh",
+            "mặt nước lặng"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/36.jpeg",
+        "caption": "Những chiếc thuyền đánh cá rực rỡ neo đậu tại cảng Đà Nẵng, cảnh quan thành phố Việt Nam ở phía sau.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941488+00:00",
+        "tags": [
+            "thuyền đánh cá",
+            "cảng Đà Nẵng",
+            "rực rỡ",
+            "thành phố"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/37.jpeg",
+        "caption": "Chùa Non Nước ở Đà Nẵng nhìn ra cảnh quan thanh bình và bờ biển, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941492+00:00",
+        "tags": [
+            "Chùa Non Nước",
+            "Ngũ Hành Sơn",
+            "Đà Nẵng",
+            "phong cảnh",
+            "tâm linh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/38.jpeg",
+        "caption": "Cảnh từ trên không của làng Pháp đẹp như tranh tại Bà Nà Hills ở Đà Nẵng, Việt Nam, với kiến trúc tuyệt đẹp.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941514+00:00",
+        "tags": [
+            "flycam",
+            "Làng Pháp",
+            "Bà Nà Hills",
+            "Đà Nẵng",
+            "kiến trúc"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/39.jpeg",
+        "caption": "Một hình thái mây hoàng hôn nổi bật trên Vịnh Đà Nẵng, ghi lại mặt nước thanh bình và những ngọn núi xa xăm.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941518+00:00",
+        "tags": [
+            "hoàng hôn",
+            "mây",
+            "Vịnh Đà Nẵng",
+            "thanh bình",
+            "núi non"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/40.jpeg",
+        "caption": "Một cảnh tượng ngoạn mục của Cầu Vàng được nâng đỡ bởi đôi bàn tay khổng lồ ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941531+00:00",
+        "tags": [
+            "Cầu Vàng",
+            "Bà Nà Hills",
+            "Đà Nẵng",
+            "ngoạn mục",
+            "kiến trúc"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/41.jpeg",
+        "caption": "Cảnh đẹp của cảnh quan thành phố Đà Nẵng và Sông Hàn dưới bầu trời nhiều mây. Lý tưởng cho hình ảnh du lịch và kiến trúc.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941552+00:00",
+        "tags": [
+            "cảnh quan thành phố",
+            "sông Hàn",
+            "Đà Nẵng",
+            "mây",
+            "du lịch"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/42.jpeg",
+        "caption": "Ngôi chùa cổ được bao quanh bởi cây cối xanh tươi ở Ngũ Hành Sơn, Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941572+00:00",
+        "tags": [
+            "chùa",
+            "Ngũ Hành Sơn",
+            "Đà Nẵng",
+            "cổ kính",
+            "cây xanh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/43.jpeg",
+        "caption": "Một cảnh thanh bình của đường chân trời Đà Nẵng với thuyền đánh cá và bãi cát dưới bầu trời nhiều mây.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941584+00:00",
+        "tags": [
+            "đường chân trời Đà Nẵng",
+            "thuyền đánh cá",
+            "bãi biển",
+            "mây",
+            "thanh bình"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/44.jpeg",
+        "caption": "Khám phá bờ biển núi non tuyệt đẹp của Đà Nẵng, Việt Nam, với cảnh biển mùa hè sôi động.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941605+00:00",
+        "tags": [
+            "bờ biển",
+            "núi non",
+            "Đà Nẵng",
+            "mùa hè",
+            "cảnh biển"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/45.jpeg",
+        "caption": "Đường chân trời Đà Nẵng tuyệt đẹp được chiếu sáng lúc chạng vạng với ánh đèn thành phố rực rỡ và bầu trời tím.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941609+00:00",
+        "tags": [
+            "đường chân trời Đà Nẵng",
+            "chạng vạng",
+            "ánh đèn thành phố",
+            "bầu trời tím"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/46.jpeg",
+        "caption": "Con đường quanh co tuyệt đẹp xuyên qua cây cối xanh tươi ở Đà Nẵng, Việt Nam, hoàn hảo cho những người đam mê du lịch và phiêu lưu.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941617+00:00",
+        "tags": [
+            "đường quanh co",
+            "cây xanh",
+            "Đà Nẵng",
+            "du lịch",
+            "phiêu lưu"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/47.jpeg",
+        "caption": "Cảnh đẹp của đường chân trời Đà Nẵng với những tòa nhà chọc trời hiện đại và bờ biển.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941629+00:00",
+        "tags": [
+            "đường chân trời Đà Nẵng",
+            "nhà chọc trời",
+            "bờ biển",
+            "hiện đại"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/48.jpeg",
+        "caption": "Một cái nhìn tuyệt đẹp từ trên cao của thành phố Đà Nẵng với những ngọn đồi xanh tươi và mây trên đầu, ghi lại vẻ đẹp đô thị và tự nhiên.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941633+00:00",
+        "tags": [
+            "flycam",
+            "Đà Nẵng",
+            "đồi xanh",
+            "mây",
+            "đô thị",
+            "tự nhiên"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/49.jpeg",
+        "caption": "Khám phá các tòa tháp lâu đài kiểu trung cổ của Bà Nà Hills ở Đà Nẵng, Việt Nam, với trang trí đường phố rực rỡ.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941637+00:00",
+        "tags": [
+            "Bà Nà Hills",
+            "lâu đài",
+            "trung cổ",
+            "Đà Nẵng",
+            "trang trí"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/50.jpeg",
+        "caption": "Cảnh quan tuyệt đẹp của đường chân trời Đà Nẵng với Sông Hàn phản chiếu kiến trúc hiện đại, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941642+00:00",
+        "tags": [
+            "đường chân trời Đà Nẵng",
+            "sông Hàn",
+            "phản chiếu",
+            "kiến trúc hiện đại"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/51.jpeg",
+        "caption": "Bờ biển đá tuyệt đẹp phản chiếu dưới bầu trời trong xanh ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941647+00:00",
+        "tags": [
+            "bờ biển đá",
+            "phản chiếu",
+            "bầu trời xanh",
+            "Đà Nẵng"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/52.jpeg",
+        "caption": "Một bóng thuyền thanh bình lúc bình minh với núi non làm nền ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941667+00:00",
+        "tags": [
+            "hình bóng",
+            "thuyền",
+            "bình minh",
+            "núi non",
+            "Đà Nẵng",
+            "thanh bình"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/53.jpeg",
+        "caption": "Cảnh đẹp của đường chân trời Đà Nẵng với Cầu Rồng bắc qua Sông Hàn dưới bầu trời trong xanh.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941694+00:00",
+        "tags": [
+            "đường chân trời Đà Nẵng",
+            "Cầu Rồng",
+            "sông Hàn",
+            "bầu trời xanh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/54.jpeg",
+        "caption": "Ghi lại cảnh hoàng hôn tuyệt đẹp tại Đà Nẵng, Việt Nam với bóng người đổ bóng trên biển.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941698+00:00",
+        "tags": [
+            "hoàng hôn",
+            "Đà Nẵng",
+            "hình bóng",
+            "biển",
+            "tuyệt đẹp"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/55.jpeg",
+        "caption": "Cảnh đen trắng quyến rũ của Cầu Vàng biểu tượng chìm trong sương mù, Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941703+00:00",
+        "tags": [
+            "Cầu Vàng",
+            "đen trắng",
+            "sương mù",
+            "Đà Nẵng",
+            "biểu tượng"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/56.jpeg",
+        "caption": "Cầu thang đá được bao quanh bởi cây cối xanh tươi rực rỡ ở Đà Nẵng, Việt Nam, vào một ngày nắng đẹp.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941714+00:00",
+        "tags": [
+            "cầu thang đá",
+            "cây xanh",
+            "Đà Nẵng",
+            "ngày nắng"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/57.jpeg",
+        "caption": "Một cái nhìn đẹp như tranh của Đà Nẵng, Việt Nam, có đường chân trời đô thị và Sông Hàn yên tĩnh.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941718+00:00",
+        "tags": [
+            "Đà Nẵng",
+            "đường chân trời",
+            "sông Hàn",
+            "yên tĩnh",
+            "phong cảnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/58.jpeg",
+        "caption": "Ảnh chụp từ trên không kiến trúc và mái nhà lấy cảm hứng từ Pháp ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941727+00:00",
+        "tags": [
+            "flycam",
+            "kiến trúc Pháp",
+            "Bà Nà Hills",
+            "Đà Nẵng",
+            "mái nhà"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/59.jpeg",
+        "caption": "Cảnh đẹp của Chùa Linh Ứng được bao quanh bởi cây cối xanh tươi ở Đà Nẵng, Việt Nam.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941746+00:00",
+        "tags": [
+            "Chùa Linh Ứng",
+            "Đà Nẵng",
+            "Sơn Trà",
+            "cây xanh",
+            "phong cảnh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/60.jpeg",
+        "caption": "Đường chân trời thành phố Đà Nẵng đổ bóng, được chụp lúc hoàng hôn với tiền cảnh biển yên bình.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941762+00:00",
+        "tags": [
+            "hình bóng",
+            "đường chân trời Đà Nẵng",
+            "hoàng hôn",
+            "biển",
+            "yên bình"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/61.jpeg",
+        "caption": "Bậc thang đường phố lịch sử ở Đà Nẵng, Việt Nam, được trang trí bằng hoa rực rỡ và kiến trúc cổ điển.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941769+00:00",
+        "tags": [
+            "bậc thang",
+            "lịch sử",
+            "hoa",
+            "Đà Nẵng",
+            "kiến trúc cổ điển"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/62.jpeg",
+        "caption": "Hoàng hôn yên bình trên cảng Đà Nẵng với những chiếc thuyền neo đậu đổ bóng phản chiếu trên mặt nước.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941776+00:00",
+        "tags": [
+            "hoàng hôn",
+            "cảng Đà Nẵng",
+            "hình bóng",
+            "thuyền",
+            "phản chiếu"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/63.jpeg",
+        "caption": "Ảnh chụp Cầu Vàng biểu tượng với tác phẩm điêu khắc bàn tay ở Đà Nẵng, Việt Nam dưới bầu trời nhiều mây.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941780+00:00",
+        "tags": [
+            "Cầu Vàng",
+            "Bà Nà Hills",
+            "Đà Nẵng",
+            "mây",
+            "biểu tượng"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/64.jpeg",
+        "caption": "Cảnh đẹp của cảnh quan thành phố Đà Nẵng với thuyền ở phía trước vào một ngày nắng đẹp.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941785+00:00",
+        "tags": [
+            "cảnh quan thành phố",
+            "thuyền",
+            "Đà Nẵng",
+            "ngày nắng"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/65.jpeg",
+        "caption": "Khám phá Cầu Vàng biểu tượng ở Đà Nẵng, Việt Nam, được nâng đỡ bởi đôi bàn tay đá khổng lồ giữa cây cối xanh tươi.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941789+00:00",
+        "tags": [
+            "Cầu Vàng",
+            "Bà Nà Hills",
+            "Đà Nẵng",
+            "biểu tượng",
+            "cây xanh"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/66.jpeg",
+        "caption": "Cảnh biển đầy mây ấn tượng ở Đà Nẵng, làm nổi bật bờ biển và biển dưới bầu trời u ám.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941796+00:00",
+        "tags": [
+            "bãi biển",
+            "mây",
+            "Đà Nẵng",
+            "ấn tượng",
+            "bầu trời u ám"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/67.jpeg",
+        "caption": "Một cảnh biển yên tĩnh nhìn từ bờ biển Đà Nẵng, với một con tàu duy nhất ở phía xa.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941806+00:00",
+        "tags": [
+            "biển",
+            "yên tĩnh",
+            "bờ biển Đà Nẵng",
+            "tàu thuyền"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/68.jpeg",
+        "caption": "Một cảnh buổi sáng thanh bình của một bãi biển ở Đà Nẵng, Việt Nam với sóng nhẹ và bầu trời trong xanh.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941810+00:00",
+        "tags": [
+            "buổi sáng",
+            "bãi biển",
+            "Đà Nẵng",
+            "sóng nhẹ",
+            "thanh bình"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/69.jpeg",
+        "caption": "Tầm nhìn quyến rũ của Cầu Rồng biểu tượng ở Đà Nẵng, phản chiếu trên mặt nước yên tĩnh.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941813+00:00",
+        "tags": [
+            "Cầu Rồng",
+            "Đà Nẵng",
+            "phản chiếu",
+            "biểu tượng",
+            "quyến rũ"
+        ]
+    },
+    {
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/danang/70.jpeg",
+        "caption": "Một cảnh tượng ngoạn mục của Cầu Rồng Đà Nẵng bắc qua Sông Hàn lúc hoàng hôn.",
+        "is_featured": false,
+        "uploaded_at": "2025-10-22T01:34:21.941817+00:00",
+        "tags": [
+            "Cầu Rồng",
+            "sông Hàn",
+            "hoàng hôn",
+            "Đà Nẵng",
+            "ngoạn mục"
+        ]
+    }
+]
