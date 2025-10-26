@@ -1,243 +1,112 @@
 [
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/1.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328055+00:00",
-        "tags": [
-            "góc rộng",
-            "Nha Trang",
-            "thành phố",
-            "biển",
-            "núi"
-        ]
+        "tags": ["góc rộng", "Nha Trang", "thành phố", "biển", "núi"],
+        "uploaded_at": "2025-10-22T01:59:07.328055+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/2.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328070+00:00",
-        "tags": [
-            "lâu đài",
-            "kiến trúc",
-            "Vịnh Nha Trang",
-            "Vinpearl",
-            "du lịch"
-        ]
+        "tags": ["lâu đài", "kiến trúc", "Vịnh Nha Trang", "Vinpearl", "du lịch"],
+        "uploaded_at": "2025-10-22T01:59:07.328070+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/3.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328075+00:00",
-        "tags": [
-            "đường chân trời",
-            "ven biển",
-            "Nha Trang",
-            "thuyền",
-            "thanh bình"
-        ]
+        "tags": ["đường chân trời", "ven biển", "Nha Trang", "thuyền", "thanh bình"],
+        "uploaded_at": "2025-10-22T01:59:07.328075+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/4.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328088+00:00",
-        "tags": [
-            "flycam",
-            "Nha Trang",
-            "bờ biển",
-            "nhà cao tầng",
-            "biển xanh"
-        ]
+        "tags": ["flycam", "Nha Trang", "bờ biển", "nhà cao tầng", "biển xanh"],
+        "uploaded_at": "2025-10-22T01:59:07.328088+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/5.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328096+00:00",
-        "tags": [
-            "bờ biển",
-            "Nha Trang",
-            "bờ đá",
-            "sóng biển",
-            "bầu trời trong xanh"
-        ]
+        "tags": ["bờ biển", "Nha Trang", "bờ đá", "sóng biển", "bầu trời trong xanh"],
+        "uploaded_at": "2025-10-22T01:59:07.328096+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/6.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328108+00:00",
-        "tags": [
-            "flycam",
-            "Nha Trang",
-            "thành phố",
-            "bờ sông",
-            "núi non"
-        ]
+        "tags": ["flycam", "Nha Trang", "thành phố", "bờ sông", "núi non"],
+        "uploaded_at": "2025-10-22T01:59:07.328108+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/7.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328111+00:00",
-        "tags": [
-            "bến du thuyền",
-            "du thuyền",
-            "nhà chọc trời",
-            "Nha Trang",
-            "du lịch"
-        ]
+        "tags": ["bến du thuyền", "du thuyền", "nhà chọc trời", "Nha Trang", "du lịch"],
+        "uploaded_at": "2025-10-22T01:59:07.328111+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/8.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328115+00:00",
-        "tags": [
-            "Vịnh Nha Trang",
-            "thuyền",
-            "nhà nổi",
-            "bầu trời xanh",
-            "thanh bình"
-        ]
+        "tags": ["Vịnh Nha Trang", "thuyền", "nhà nổi", "bầu trời xanh", "thanh bình"],
+        "uploaded_at": "2025-10-22T01:59:07.328115+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/9.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328122+00:00",
-        "tags": [
-            "hoàng hôn",
-            "Vịnh Nha Trang",
-            "núi non",
-            "thuyền",
-            "yên tĩnh"
-        ]
+        "tags": ["hoàng hôn", "Vịnh Nha Trang", "núi non", "thuyền", "yên tĩnh"],
+        "uploaded_at": "2025-10-22T01:59:07.328122+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/10.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328125+00:00",
-        "tags": [
-            "flycam",
-            "Nha Trang",
-            "bờ biển",
-            "nhà cao tầng",
-            "biển xanh"
-        ]
+        "tags": ["flycam", "Nha Trang", "bờ biển", "nhà cao tầng", "biển xanh"],
+        "uploaded_at": "2025-10-22T01:59:07.328125+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/11.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328133+00:00",
-        "tags": [
-            "bãi biển",
-            "Nha Trang",
-            "sóng biển",
-            "bờ đá",
-            "thanh bình"
-        ]
+        "tags": ["bãi biển", "Nha Trang", "sóng biển", "bờ đá", "thanh bình"],
+        "uploaded_at": "2025-10-22T01:59:07.328133+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/12.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328143+00:00",
-        "tags": [
-            "hoàng hôn",
-            "biển",
-            "Nha Trang",
-            "yên tĩnh",
-            "màu sắc"
-        ]
+        "tags": ["hoàng hôn", "biển", "Nha Trang", "yên tĩnh", "màu sắc"],
+        "uploaded_at": "2025-10-22T01:59:07.328143+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/13.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328156+00:00",
-        "tags": [
-            "cảnh quan thành phố",
-            "ven biển",
-            "bờ đá",
-            "Nha Trang",
-            "ấn tượng"
-        ]
+        "tags": ["cảnh quan thành phố", "ven biển", "bờ đá", "Nha Trang", "ấn tượng"],
+        "uploaded_at": "2025-10-22T01:59:07.328156+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/14.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328162+00:00",
-        "tags": [
-            "flycam",
-            "bờ biển",
-            "kiến trúc",
-            "Nha Trang",
-            "thành phố biển"
-        ]
+        "tags": ["flycam", "bờ biển", "kiến trúc", "Nha Trang", "thành phố biển"],
+        "uploaded_at": "2025-10-22T01:59:07.328162+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/15.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328183+00:00",
-        "tags": [
-            "bình minh",
-            "vàng",
-            "biển",
-            "Nha Trang",
-            "phản chiếu"
-        ]
+        "tags": ["bình minh", "vàng", "biển", "Nha Trang", "phản chiếu"],
+        "uploaded_at": "2025-10-22T01:59:07.328183+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/16.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328188+00:00",
-        "tags": [
-            "flycam",
-            "bờ biển",
-            "Nha Trang",
-            "sóng nhẹ",
-            "cây cọ",
-            "thanh bình"
-        ]
+        "tags": ["flycam", "bờ biển", "Nha Trang", "sóng nhẹ", "cây cọ", "thanh bình"],
+        "uploaded_at": "2025-10-22T01:59:07.328188+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/17.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328191+00:00",
-        "tags": [
-            "Vinpearl Resort",
-            "Nha Trang",
-            "sang trọng",
-            "biển",
-            "núi"
-        ]
+        "tags": ["Vinpearl Resort", "Nha Trang", "sang trọng", "biển", "núi"],
+        "uploaded_at": "2025-10-22T01:59:07.328191+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/18.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328195+00:00",
-        "tags": [
-            "hoàng hôn",
-            "bãi biển Nha Trang",
-            "hình bóng",
-            "cầu tàu",
-            "ngoạn mục"
-        ]
+        "tags": ["hoàng hôn", "bãi biển Nha Trang", "hình bóng", "cầu tàu", "ngoạn mục"],
+        "uploaded_at": "2025-10-22T01:59:07.328195+00:00"
     },
     {
-        "image_url": "httpsTwo-dimensional array/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/19.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328202+00:00",
-        "tags": [
-            "đường phố",
-            "nhộn nhịp",
-            "Nha Trang",
-            "nhà cao tầng",
-            "xe máy"
-        ]
+        "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/19.jpeg",
+        "tags": ["đường phố", "nhộn nhịp", "Nha Trang", "nhà cao tầng", "xe máy"],
+        "uploaded_at": "2025-10-22T01:59:07.328202+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/20.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328206+00:00",
-        "tags": [
-            "Cầu Thị Nại",
-            "yên bình",
-            "bầu trời xanh",
-            "Nha Trang"
-        ]
+        "tags": ["Cầu Thị Nại", "yên bình", "bầu trời xanh", "Nha Trang"],
+        "uploaded_at": "2025-10-22T01:59:07.328206+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/21.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328213+00:00",
-        "tags": [
-            "flycam",
-            "bãi biển Nha Trang",
-            "dù che",
-            "bờ biển",
-            "phong cảnh"
-        ]
+        "tags": ["flycam", "bãi biển Nha Trang", "dù che", "bờ biển", "phong cảnh"],
+        "uploaded_at": "2025-10-22T01:59:07.328213+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/khanhhoa/22.jpeg",
-        "uploaded_at": "2025-10-22T01:59:07.328221+00:00",
-        "tags": [
-            "tàu chở hàng",
-            "Vịnh Nha Trang",
-            "núi non",
-            "yên tĩnh"
-        ]
+        "tags": ["tàu chở hàng", "Vịnh Nha Trang", "núi non", "yên tĩnh"],
+        "uploaded_at": "2025-10-22T01:59:07.328221+00:00"
     }
 ]
