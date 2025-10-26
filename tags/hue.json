@@ -1,562 +1,237 @@
 [
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/2.jpeg",
-        "caption": "Một người phụ nữ đội nón lá đứng bên những cánh cửa màu đỏ được trang trí công phu ở Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448280+00:00",
-        "tags": [
-            "phụ nữ Việt Nam",
-            "nón lá",
-            "cửa đỏ",
-            "Huế"
-        ]
+        "tags": ["phụ nữ Việt Nam", "nón lá", "cửa đỏ", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448280+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/3.jpeg",
-        "caption": "Con đường yên tĩnh xuyên qua những khu rừng thông tươi tốt ở Thành phố Huế, Việt Nam, mang đến một lối thoát cảnh quan yên bình.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448285+00:00",
-        "tags": [
-            "rừng thông",
-            "con đường",
-            "yên bình",
-            "Huế"
-        ]
+        "tags": ["rừng thông", "con đường", "yên bình", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448285+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/6.jpeg",
-        "caption": "Ngư dân quăng lưới trên một dòng sông yên bình ở Huế, ghi lại hoạt động đánh bắt cá truyền thống của Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448307+00:00",
-        "tags": [
-            "ngư dân",
-            "đánh cá",
-            "sông Hương",
-            "Huế"
-        ]
+        "tags": ["ngư dân", "đánh cá", "sông Hương", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448307+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/7.jpeg",
-        "caption": "Quang cảnh đẹp như tranh của ngôi chùa lịch sử ở Huế, Việt Nam, thể hiện kiến trúc cổ kính và khung cảnh tươi tốt xung quanh.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448317+00:00",
-        "tags": [
-            "chùa",
-            "kiến trúc cổ",
-            "Huế",
-            "du lịch"
-        ]
+        "tags": ["chùa", "kiến trúc cổ", "Huế", "du lịch"],
+        "uploaded_at": "2025-10-20T14:43:21.448317+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/8.jpeg",
-        "caption": "Khám phá kiến trúc tuyệt đẹp và không gian thanh bình của Kinh thành Huế tại Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448326+00:00",
-        "tags": [
-            "Kinh thành Huế",
-            "kiến trúc",
-            "lịch sử",
-            "Việt Nam"
-        ]
+        "tags": ["Kinh thành Huế", "kiến trúc", "lịch sử", "Việt Nam"],
+        "uploaded_at": "2025-10-20T14:43:21.448326+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/9.jpeg",
-        "caption": "Cổng chùa được chạm khắc tinh xảo ở Huế, Việt Nam, thể hiện kiến trúc truyền thống của Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448336+00:00",
-        "tags": [
-            "cổng chùa",
-            "kiến trúc truyền thống",
-            "Huế"
-        ]
+        "tags": ["cổng chùa", "kiến trúc truyền thống", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448336+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/10.jpeg",
-        "caption": "Kiến trúc truyền thống tuyệt đẹp của Việt Nam với những chậu cây cảnh ở Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448379+00:00",
-        "tags": [
-            "kiến trúc truyền thống",
-            "cây cảnh",
-            "Huế"
-        ]
+        "tags": ["kiến trúc truyền thống", "cây cảnh", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448379+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/11.jpeg",
-        "caption": "Con đường rừng tre yên bình ở Huế, Việt Nam, được bao quanh bởi cây xanh tươi tốt và vẻ đẹp tự nhiên.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448389+00:00",
-        "tags": [
-            "rừng tre",
-            "con đường",
-            "Huế",
-            "thiên nhiên"
-        ]
+        "tags": ["rừng tre", "con đường", "Huế", "thiên nhiên"],
+        "uploaded_at": "2025-10-20T14:43:21.448389+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/12.jpeg",
-        "caption": "Ngư dân ở Huế, Việt Nam quăng lưới từ những chiếc thuyền nhỏ trên một dòng sông thanh bình.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448393+00:00",
-        "tags": [
-            "ngư dân",
-            "đánh cá",
-            "Huế",
-            "sông nước"
-        ]
+        "tags": ["ngư dân", "đánh cá", "Huế", "sông nước"],
+        "uploaded_at": "2025-10-20T14:43:21.448393+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/13.jpeg",
-        "caption": "Ngôi chùa rực rỡ sắc màu thể hiện kiến trúc truyền thống của Việt Nam tại Huế. Hoàn hảo cho các chủ đề văn hóa và du lịch.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448404+00:00",
-        "tags": [
-            "chùa",
-            "kiến trúc truyền thống",
-            "Huế",
-            "văn hóa",
-            "du lịch"
-        ]
+        "tags": ["chùa", "kiến trúc truyền thống", "Huế", "văn hóa", "du lịch"],
+        "uploaded_at": "2025-10-20T14:43:21.448404+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/14.jpeg",
-        "caption": "Mọi người đi qua một cây cầu tre bắc qua mặt nước ở vùng nông thôn Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448421+00:00",
-        "tags": [
-            "cầu tre",
-            "nông thôn",
-            "Huế",
-            "cuộc sống đời thường"
-        ]
+        "tags": ["cầu tre", "nông thôn", "Huế", "cuộc sống đời thường"],
+        "uploaded_at": "2025-10-20T14:43:21.448421+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/15.jpeg",
-        "caption": "Quang cảnh ban ngày của một con đường rợp bóng cây xanh tươi tốt ở Huế, Việt Nam, với xe máy trên đường.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448424+00:00",
-        "tags": [
-            "đường phố",
-            "cây xanh",
-            "Huế",
-            "giao thông"
-        ]
+        "tags": ["đường phố", "cây xanh", "Huế", "giao thông"],
+        "uploaded_at": "2025-10-20T14:43:21.448424+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/16.jpeg",
-        "caption": "Bức ảnh chụp từ trên cao tuyệt đẹp của Hổ Quyền lịch sử được bao quanh bởi cây xanh tươi tốt ở Thành phố Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448437+00:00",
-        "tags": [
-            "Hổ Quyền",
-            "flycam",
-            "lịch sử",
-            "Huế"
-        ]
+        "tags": ["Hổ Quyền", "flycam", "lịch sử", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448437+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/17.jpeg",
-        "caption": "Ngọ Môn uy nghi của Huế, thể hiện sự sang trọng trong kiến trúc Việt Nam giữa cây cối xanh tươi.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448441+00:00",
-        "tags": [
-            "Ngọ Môn",
-            "kiến trúc Việt Nam",
-            "lịch sử",
-            "Huế"
-        ]
+        "tags": ["Ngọ Môn", "kiến trúc Việt Nam", "lịch sử", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448441+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/18.jpeg",
-        "caption": "Một tòa tháp chùa lịch sử nổi lên thanh lịch giữa những cây thông ở Huế, Việt Nam, thể hiện kiến trúc cổ kính.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448445+00:00",
-        "tags": [
-            "tháp chùa",
-            "cây thông",
-            "Huế",
-            "kiến trúc cổ"
-        ]
+        "tags": ["tháp chùa", "cây thông", "Huế", "kiến trúc cổ"],
+        "uploaded_at": "2025-10-20T14:43:21.448445+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/19.jpeg",
-        "caption": "Một khung cảnh thanh bình của những chiếc thuyền đánh cá vào lúc bình minh ở Huế, Việt Nam, ghi lại vẻ đẹp thanh bình của các tuyến đường thủy.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448449+00:00",
-        "tags": [
-            "thuyền đánh cá",
-            "bình minh",
-            "Huế",
-            "sông nước"
-        ]
+        "tags": ["thuyền đánh cá", "bình minh", "Huế", "sông nước"],
+        "uploaded_at": "2025-10-20T14:43:21.448449+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/20.jpeg",
-        "caption": "Chi tiết kiến trúc truyền thống trong Kinh thành Huế, Việt Nam, thể hiện các chi tiết trang trí và sự khéo léo của thợ thủ công.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448453+00:00",
-        "tags": [
-            "Kinh thành Huế",
-            "kiến trúc truyền thống",
-            "chi tiết",
-            "văn hóa"
-        ]
+        "tags": ["Kinh thành Huế", "kiến trúc truyền thống", "chi tiết", "văn hóa"],
+        "uploaded_at": "2025-10-20T14:43:21.448453+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/21.jpeg",
-        "caption": "Ngư dân quăng lưới trên một dòng sông yên tĩnh ở Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448457+00:00",
-        "tags": [
-            "ngư dân",
-            "đánh cá",
-            "sông nước",
-            "Huế"
-        ]
+        "tags": ["ngư dân", "đánh cá", "sông nước", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448457+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/22.jpeg",
-        "caption": "Ngư dân quăng lưới trên một dòng sông đẹp như tranh ở Huế, Việt Nam, thể hiện kỹ thuật đánh bắt cá truyền thống.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448461+00:00",
-        "tags": [
-            "ngư dân",
-            "đánh cá truyền thống",
-            "Huế"
-        ]
+        "tags": ["ngư dân", "đánh cá truyền thống", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448461+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/23.jpeg",
-        "caption": "Những chiếc thuyền đánh cá thanh bình lúc hoàng hôn ở Thành phố Huế, Việt Nam, trên nền cảnh quan mặt nước yên ả.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448465+00:00",
-        "tags": [
-            "thuyền đánh cá",
-            "hoàng hôn",
-            "Huế",
-            "sông nước"
-        ]
+        "tags": ["thuyền đánh cá", "hoàng hôn", "Huế", "sông nước"],
+        "uploaded_at": "2025-10-20T14:43:21.448465+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/24.jpeg",
-        "caption": "Quang cảnh bờ sông yên tĩnh ở Huế, Việt Nam với một chiếc thuyền truyền thống và những người qua lại.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448468+00:00",
-        "tags": [
-            "bờ sông",
-            "thuyền truyền thống",
-            "Huế",
-            "cuộc sống đời thường"
-        ]
+        "tags": ["bờ sông", "thuyền truyền thống", "Huế", "cuộc sống đời thường"],
+        "uploaded_at": "2025-10-20T14:43:21.448468+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/25.jpeg",
-        "caption": "Khung cảnh buổi sáng quyến rũ dọc theo một con đường yên tĩnh ở Huế, Việt Nam, được bao quanh bởi tán lá tươi tốt và ánh nắng dịu nhẹ.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448477+00:00",
-        "tags": [
-            "buổi sáng",
-            "con đường",
-            "Huế",
-            "thiên nhiên"
-        ]
+        "tags": ["buổi sáng", "con đường", "Huế", "thiên nhiên"],
+        "uploaded_at": "2025-10-20T14:43:21.448477+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/26.jpeg",
-        "caption": "Cổng vòm lịch sử dẫn đến di tích cổ ở Huế, Việt Nam, thể hiện kiến trúc truyền thống.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448485+00:00",
-        "tags": [
-            "cổng vòm",
-            "di tích cổ",
-            "Huế",
-            "kiến trúc"
-        ]
+        "tags": ["cổng vòm", "di tích cổ", "Huế", "kiến trúc"],
+        "uploaded_at": "2025-10-20T14:43:21.448485+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/29.jpeg",
-        "caption": "Khám phá Lăng Khải Định lịch sử ở Huế, Việt Nam, được bao quanh bởi cây xanh tươi tốt.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448502+00:00",
-        "tags": [
-            "Lăng Khải Định",
-            "lịch sử",
-            "Huế",
-            "du lịch"
-        ]
+        "tags": ["Lăng Khải Định", "lịch sử", "Huế", "du lịch"],
+        "uploaded_at": "2025-10-20T14:43:21.448502+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/30.jpeg",
-        "caption": "Quang cảnh thanh bình của Chùa Thiên Mụ lịch sử được bao quanh bởi cây xanh tươi tốt ở Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448506+00:00",
-        "tags": [
-            "Chùa Thiên Mụ",
-            "lịch sử",
-            "Huế",
-            "phong cảnh"
-        ]
+        "tags": ["Chùa Thiên Mụ", "lịch sử", "Huế", "phong cảnh"],
+        "uploaded_at": "2025-10-20T14:43:21.448506+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/31.jpeg",
-        "caption": "Khung cảnh đẹp như tranh của những ngư dân đang quăng lưới trên một dòng sông yên tĩnh ở Huế, Việt Nam, thể hiện các phương pháp đánh bắt cá truyền thống.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448515+00:00",
-        "tags": [
-            "ngư dân",
-            "đánh cá",
-            "Huế",
-            "truyền thống"
-        ]
+        "tags": ["ngư dân", "đánh cá", "Huế", "truyền thống"],
+        "uploaded_at": "2025-10-20T14:43:21.448515+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/32.jpeg",
-        "caption": "Khám phá Kinh thành Huế sôi động, một di sản thế giới được UNESCO công nhận tại Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448519+00:00",
-        "tags": [
-            "Kinh thành Huế",
-            "UNESCO",
-            "di sản",
-            "Việt Nam"
-        ]
+        "tags": ["Kinh thành Huế", "UNESCO", "di sản", "Việt Nam"],
+        "uploaded_at": "2025-10-20T14:43:21.448519+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/33.jpeg",
-        "caption": "Khám phá các chi tiết trang trí công phu của Kinh thành Huế, thể hiện thiết kế truyền thống và di sản lịch sử của Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448527+00:00",
-        "tags": [
-            "Kinh thành Huế",
-            "chi tiết trang trí",
-            "di sản lịch sử",
-            "Việt Nam"
-        ]
+        "tags": ["Kinh thành Huế", "chi tiết trang trí", "di sản lịch sử", "Việt Nam"],
+        "uploaded_at": "2025-10-20T14:43:21.448527+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/34.jpeg",
-        "caption": "Ngôi chùa tuyệt đẹp ở Huế, Việt Nam, thể hiện các chi tiết kiến trúc phức tạp dưới bầu trời xanh trong.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448531+00:00",
-        "tags": [
-            "chùa",
-            "kiến trúc",
-            "Huế",
-            "văn hóa"
-        ]
+        "tags": ["chùa", "kiến trúc", "Huế", "văn hóa"],
+        "uploaded_at": "2025-10-20T14:43:21.448531+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/35.jpeg",
-        "caption": "Đàn vịt kiếm ăn bên hồ ở Huế, Việt Nam với núi non làm nền.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448535+00:00",
-        "tags": [
-            "vịt",
-            "hồ",
-            "Huế",
-            "động vật"
-        ]
+        "tags": ["vịt", "hồ", "Huế", "động vật"],
+        "uploaded_at": "2025-10-20T14:43:21.448535+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/36.jpeg",
-        "caption": "Quang cảnh từ trên cao tuyệt đẹp của Huế với cây xanh tươi tốt và bờ sông đẹp như tranh ở Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448539+00:00",
-        "tags": [
-            "Huế từ trên cao",
-            "cây xanh",
-            "bờ sông",
-            "flycam"
-        ]
+        "tags": ["Huế từ trên cao", "cây xanh", "bờ sông", "flycam"],
+        "uploaded_at": "2025-10-20T14:43:21.448539+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/38.jpeg",
-        "caption": "Ảnh chụp dọc của tháp Lăng Khải Định được trang trí công phu giữa những ngọn đồi xanh tươi ở Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448547+00:00",
-        "tags": [
-            "Lăng Khải Định",
-            "tháp",
-            "Huế",
-            "kiến trúc"
-        ]
+        "tags": ["Lăng Khải Định", "tháp", "Huế", "kiến trúc"],
+        "uploaded_at": "2025-10-20T14:43:21.448547+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/39.jpeg",
-        "caption": "Du khách đi dạo bên cổng cổ ở Kinh thành Huế dưới bầu trời xanh trong ở Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448552+00:00",
-        "tags": [
-            "du khách",
-            "cổng cổ",
-            "Kinh thành Huế",
-            "du lịch"
-        ]
+        "tags": ["du khách", "cổng cổ", "Kinh thành Huế", "du lịch"],
+        "uploaded_at": "2025-10-20T14:43:21.448552+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/40.jpeg",
-        "caption": "Cổng đá cổ kính tại Kinh thành Huế lịch sử ở Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448556+00:00",
-        "tags": [
-            "cổng đá",
-            "Kinh thành Huế",
-            "lịch sử"
-        ]
+        "tags": ["cổng đá", "Kinh thành Huế", "lịch sử"],
+        "uploaded_at": "2025-10-20T14:43:21.448556+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/42.jpeg",
-        "caption": "Một quang cảnh thanh bình của một chiếc thuyền và cây cối trên một hồ nước yên tĩnh gần núi ở Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448565+00:00",
-        "tags": [
-            "thuyền",
-            "hồ nước",
-            "núi",
-            "Huế"
-        ]
+        "tags": ["thuyền", "hồ nước", "núi", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448565+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/43.jpeg",
-        "caption": "Quang cảnh thanh bình của một ngôi đền lịch sử ở Huế, Việt Nam, với một cây hoa đang nở tượng trưng cho di sản văn hóa.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448572+00:00",
-        "tags": [
-            "đền",
-            "cây hoa",
-            "di sản văn hóa",
-            "Huế"
-        ]
+        "tags": ["đền", "cây hoa", "di sản văn hóa", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448572+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/44.jpeg",
-        "caption": "Khám phá cây xanh tươi tốt và kiến trúc cổ kính của một khu vườn lịch sử ở Huế, Việt Nam. Một trải nghiệm văn hóa thanh bình.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448581+00:00",
-        "tags": [
-            "khu vườn",
-            "kiến trúc cổ",
-            "Huế",
-            "văn hóa"
-        ]
+        "tags": ["khu vườn", "kiến trúc cổ", "Huế", "văn hóa"],
+        "uploaded_at": "2025-10-20T14:43:21.448581+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/45.jpeg",
-        "caption": "Một cặp đôi đi qua một cổng vòm cổ ở Huế, Việt Nam với tán lá rực rỡ và bầu trời trong xanh.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448589+00:00",
-        "tags": [
-            "cặp đôi",
-            "cổng vòm",
-            "Huế",
-            "lãng mạn"
-        ]
+        "tags": ["cặp đôi", "cổng vòm", "Huế", "lãng mạn"],
+        "uploaded_at": "2025-10-20T14:43:21.448589+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/46.jpeg",
-        "caption": "Quang cảnh từ trên cao tuyệt đẹp của những cánh đồng lúa xanh tươi gần Huế, Việt Nam, được bao quanh bởi một thành phố và những ngọn núi xa xôi.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448595+00:00",
-        "tags": [
-            "cánh đồng lúa",
-            "flycam",
-            "Huế",
-            "nông thôn"
-        ]
+        "tags": ["cánh đồng lúa", "flycam", "Huế", "nông thôn"],
+        "uploaded_at": "2025-10-20T14:43:21.448595+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/47.jpeg",
-        "caption": "Quang cảnh tuyệt đẹp của Chùa Thiên Mụ và các khu vườn ở Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448625+00:00",
-        "tags": [
-            "Chùa Thiên Mụ",
-            "khu vườn",
-            "Huế",
-            "phong cảnh"
-        ]
+        "tags": ["Chùa Thiên Mụ", "khu vườn", "Huế", "phong cảnh"],
+        "uploaded_at": "2025-10-20T14:43:21.448625+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/48.jpeg",
-        "caption": "Hoàng hôn tuyệt đẹp trên một đầm phá yên tĩnh ở Huế, Việt Nam với màu sắc rực rỡ phản chiếu trên mặt nước.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448630+00:00",
-        "tags": [
-            "hoàng hôn",
-            "đầm phá",
-            "Huế",
-            "phản chiếu"
-        ]
+        "tags": ["hoàng hôn", "đầm phá", "Huế", "phản chiếu"],
+        "uploaded_at": "2025-10-20T14:43:21.448630+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/49.jpeg",
-        "caption": "Vọng lâu bằng gỗ duyên dáng bên hồ được bao quanh bởi khu rừng tươi tốt ở Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448633+00:00",
-        "tags": [
-            "vọng lâu",
-            "hồ",
-            "rừng",
-            "Huế"
-        ]
+        "tags": ["vọng lâu", "hồ", "rừng", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448633+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/50.jpeg",
-        "caption": "Khám phá vẻ đẹp kỳ bí của một công trình kiến trúc hình rồng bị bỏ hoang ở Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448637+00:00",
-        "tags": [
-            "công trình bỏ hoang",
-            "con rồng",
-            "Huế",
-            "khám phá"
-        ]
+        "tags": ["công trình bỏ hoang", "con rồng", "Huế", "khám phá"],
+        "uploaded_at": "2025-10-20T14:43:21.448637+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/51.jpeg",
-        "caption": "Lối vào được trang trí công phu của Lăng Khải Định ở Huế, Việt Nam, thể hiện kiến trúc chi tiết.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448642+00:00",
-        "tags": [
-            "Lăng Khải Định",
-            "lối vào",
-            "kiến trúc",
-            "Huế"
-        ]
+        "tags": ["Lăng Khải Định", "lối vào", "kiến trúc", "Huế"],
+        "uploaded_at": "2025-10-20T14:43:21.448642+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/52.jpeg",
-        "caption": "Một khung cảnh thanh bình trong Kinh thành Huế, Việt Nam, thể hiện kiến trúc truyền thống với những cây xanh tươi tốt.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448647+00:00",
-        "tags": [
-            "Kinh thành Huế",
-            "kiến trúc truyền thống",
-            "thanh bình"
-        ]
+        "tags": ["Kinh thành Huế", "kiến trúc truyền thống", "thanh bình"],
+        "uploaded_at": "2025-10-20T14:43:21.448647+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/53.jpeg",
-        "caption": "Quang cảnh của một cổng vào lịch sử ở Huế, Việt Nam, được bao quanh bởi những cây xanh tươi tốt.",
-        "is_featured": false,
-        "uploaded_at": "2025-10-20T14:43:21.448652+00:00",
-        "tags": [
-            "cổng lịch sử",
-            "Huế",
-            "kiến trúc",
-            "cây xanh"
-        ]
+        "tags": ["cổng lịch sử", "Huế", "kiến trúc", "cây xanh"],
+        "uploaded_at": "2025-10-20T14:43:21.448652+00:00"
     },
     {
         "image_url": "https://github.com/ThucNguyen1705/SE2025-14.1/tree/main/data/vietnam_landscape_samples/images/hue/54.jpeg",
-        "caption": "Khám phá kiến trúc cổ kính sôi động của thành phố lịch sử và địa danh du lịch của Huế, Việt Nam.",
-        "is_featured": false,
-        "uploaded_at": "2aS's birthday's-10-20T14:43:21.448658+00:00",
-        "tags": [
-            "kiến trúc cổ",
-            "thành phố lịch sử",
-            "Huế",
-            "du lịch"
-        ]
+        "tags": ["kiến trúc cổ", "thành phố lịch sử", "Huế", "du lịch"],
+        "uploaded_at": "2025-10-20T14:43:21.448658+00:00"
     }
 ]
