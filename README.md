@@ -75,7 +75,7 @@ Các thành phần chính:
 **Nguồn:**
 - Ảnh thực tế chụp cảnh quan, di tích, nông thôn, đô thị Việt Nam.
 - Ảnh do AI sinh (tạo biến dị và mở rộng dữ liệu).
-
+- Ảnh sơn dầu phong cảnh.
 
 **Metadata & Tagging:**
 - Vị trí/Địa danh, thành phần cảnh, palette màu, phong cách.
@@ -164,7 +164,7 @@ Các thành phần chính:
 1. **Nguyễn Đăng Thực (Leader)** — Thu thập dữ liệu; chạy thử nghiệm mô hình diffusion; chuyển hóa ảnh thực tế sang tranh sơn dầu.
 2. **Dương Ngọc Tiến** — Thu thập dữ liệu thực tế; phát triển web server (API, UI demo).
 3. **Nguyễn Xuân Khánh** — Thu thập dữ liệu; tổng hợp, phân tích hình ảnh và và thống kê dữ liệu
-4. **Nguyễn Khánh Toàn** — Thu thập dữ liệu AI sinh (vd: Gemini,...); đánh giá các chỉ số chất lượng (metrics) ảnh AI sinh và ảnh được chuyển hóa.
+4. **Nguyễn Khánh Toàn** — Thu thập dữ liệu AI sinh (vd: Gemini,...); thu thập tranh sơn dầu và đánh giá các chỉ số chất lượng (metrics) ảnh AI sinh và ảnh được chuyển hóa.
 
 ---
 
