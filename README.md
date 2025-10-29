@@ -146,7 +146,7 @@ Các thành phần chính:
 - Deliverable: dataset sạch & tập cấu hình huấn luyện.
 
 **Tuần 3 — Finetune & Thử nghiệm**
-- Finetune (LoRA/adapter), thử image-to-image chuyển sơn dầu.
+- Finetune , thử image-to-image chuyển sơn dầu sử dụng CycleGAN với 3 mô hình pretrain khác nhau
 - Deliverable: checkpoints & gallery demo.
 
 **Tuần 4 — Triển khai demo & Đánh giá**
