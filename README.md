@@ -1,182 +1,144 @@
-# SE2025-14.1 — Vietnamese Oil Painting Generator
+# Vietnamese Oil Painting Generator
 
-> **Text-to-Image AI** — Tạo tranh sơn dầu nghệ thuật từ mô tả văn bản và ảnh thực tế, lấy cảm hứng từ cảnh quan và văn hóa Việt Nam.
+**Vietnamese Oil Painting Generator** is a text-to-image generation project based on Stable Diffusion, fine-tuned using **LoRA** to generate oil painting–style images inspired by Vietnamese landscapes and cultural scenes.
 
----
-**Trạng thái:** Thu thập dữ liệu và xây dựng mô hình chuyển đổi 
-
-**Công nghệ chính:** Stable Diffusion · CLIP · Python · PyTorch · FastAPI/Flask 
+The project combines real-world Vietnamese visual content with artistic oil painting characteristics, enabling the model to produce stylistically consistent artwork from textual prompts.
 
 ---
 
-## Mục lục
-1. [Tóm tắt dự án](#tóm-tắt-dự-án)
-2. [Mục tiêu & Phạm vi](#mục-tiêu--phạm-vi)
-3. [Kiến trúc hệ thống (tóm tắt)](#kiến-trúc-hệ-thống-tóm-tắt)
-4. [Dữ liệu](#dữ-liệu)
-5. [Mô hình & Quy trình huấn luyện](#mô-hình--quy-trình-huấn-luyện)
-6. [Triển khai & Giao diện người dùng](#triển-khai--giao-diện-người-dùng)
-7. [Đánh giá & Metrics](#đánh-giá--metrics)
-8. [Tiến độ thực hiện (5 tuần)](#tiến-độ-thực-hiện-5-tuần)
-9. [Đóng góp nhóm](#đóng-góp-nhóm)
-10. [Kết luận & Hướng phát triển tiếp theo](#kết-luận--hướng-phát-triển-tiếp-theo)
-11. [Tài liệu & Liên hệ](#tài-liệu--liên-hệ)
+## Project Overview
+
+- Task: Text-to-Image Generation  
+- Domain: Artistic Image Synthesis  
+- Style Focus: Oil Painting  
+- Cultural Theme: Vietnamese landscapes and culture  
+- Fine-tuning Method: LoRA (Low-Rank Adaptation)
 
 ---
 
-## Tóm tắt dự án
+## Model
 
-Mục tiêu của **SE2025-14.1** là xây dựng một pipeline reproducible cho bài toán **text-to-image / image-to-image** chuyên biệt cho phong cách **tranh sơn dầu Việt Nam**. Dự án tập trung vào:
-
-- Xây dựng **bộ dữ liệu chất lượng** (ảnh thực tế + metadata) cho miền cảnh quan Việt Nam.
-- Fine-tune Stable Diffusion (hoặc sử dụng kỹ thuật adapter/LoRA) để tối ưu phong cách sơn dầu.
-- Triển khai web demo để minh họa kết quả và thu thập đánh giá người dùng.
-
----
-
-## Mục tiêu & Phạm vi
-
-**Mục tiêu chính:**
-- Sinh ảnh có tính nghệ thuật, màu sắc và kết cấu giống tranh sơn dầu.
-- Đảm bảo độ phù hợp giữa prompt và nội dung ảnh.
-- Xây dựng pipeline có thể lặp lại (reproducible) và dễ trình diễn.
-
-**Phạm vi:**
-- Ưu tiên **xây dựng bộ dữ liệu** và pipeline tiền xử lý.
-- Mô hình sử dụng **Stable Diffusion** làm core (fine-tune / LoRA).
-- Không bao gồm deployment production toàn diện (chỉ prototype/web demo).
+- Base Model: Stable Diffusion (to be specified)  
+- Architecture: Latent Diffusion Model  
+- Fine-tuning Scope: Cross-attention layers via LoRA  
+- Output: Oil painting–style images  
 
 ---
 
-## Kiến trúc hệ thống (tóm tắt)
+## Dataset
+
+The dataset is constructed to balance semantic content learning and artistic style learning.
+
+- Total images: ~1,300  
+  - ~1,200 real-world images of Vietnamese locations and environments  
+  - ~100 oil painting artworks  
+- Training objective:
+  - Learn Vietnamese visual characteristics (landscape, architecture, atmosphere)
+  - Learn oil painting texture, color palette, and brush strokes
+
+> Note: The dataset is currently private and used for internal training only.
+
+---
+
+## Data Processing
+
+- Image resizing to a fixed resolution  
+- Aspect-ratio–preserving cropping  
+- Image quality filtering  
+- Normalization compatible with Stable Diffusion  
+- Caption-based supervision  
+
+---
+
+## Captioning Strategy
+
+- Each image is paired with a text caption  
+- Captions describe:
+  - Scene content (location, environment, objects)
+  - Artistic attributes (oil painting style, brush strokes, lighting)
+- Caption format follows Stable Diffusion prompt conventions  
+
+---
+
+## Training Configuration
+
+| Parameter | Value |
+|---------|------|
+| Resolution | TBD |
+| Batch size | TBD |
+| Learning rate | TBD |
+| Optimizer | TBD |
+| Training steps / epochs | TBD |
+| Mixed precision | FP16 |
+| LoRA rank | TBD |
+
+---
+
+## Training Procedure
+
+Example training command (placeholder):
+
+```bash
+accelerate launch train_lora.py \
+  --pretrained_model_name_or_path BASE_MODEL \
+  --train_data_dir DATASET_PATH \
+  --resolution XXX \
+  --train_batch_size XX \
+  --learning_rate X.XXe-X \
+  --max_train_steps XXXX \
+  --output_dir output
+```
+
+---
+
+## Inference
+
+The trained LoRA weights can be loaded using Diffusers or Stable Diffusion WebUI.
+
+Example prompt:
 
 ```
-+------------+       +-------------+        +------------+      +----------+
-|  Web UI    | <---> | API Server  | <--->  | Inference  | <--->| Model
-| (FastAPI)  |       | (FastAPI)   |        | Service    |      | Checkpoint
-+------------+       +-------------+        +------------+      +----------+
-       |                                                          ^
-       |                                                          |
-       v                                                          |
-  User prompts / images                                      Fine-tuned Stable
-                                                           Diffusion + LoRA
+An oil painting of a Vietnamese countryside landscape,
+traditional houses, rice fields, warm lighting,
+oil painting style, detailed brush strokes
 ```
 
-Các thành phần chính:
-- **Web UI**: giao diện gửi prompt/ảnh, xem kết quả, gửi feedback.
-- **API Server**: quản lý job, logging, rate limiting.
-- **Inference Service**: xử lý model (text encoder + VAE + U-Net) và trả ảnh.
-- **Bộ dữ liệu & Storage**: lưu ảnh gốc, ảnh sinh, metadata.
+---
+
+## Results
+
+Qualitative and quantitative evaluation results will be added after full experimentation.
+
+Preliminary observations:
+- Consistent oil painting textures  
+- Clear Vietnamese environmental characteristics  
+- Stable composition across different prompts  
 
 ---
 
-## Dữ liệu
+## Limitations
 
-**Nguồn:**
-- Ảnh thực tế chụp cảnh quan, di tích, nông thôn, đô thị Việt Nam.
-- Ảnh do AI sinh (tạo biến dị và mở rộng dữ liệu).
-- Ảnh sơn dầu phong cảnh.
-
-**Metadata & Tagging:**
-- Vị trí/Địa danh, thành phần cảnh, palette màu, phong cách.
-- Chuẩn hóa kích thước, tỉ lệ, và loại bỏ ảnh kém chất lượng.
-
-**KPI dữ liệu:**
-- Mục tiêu ban đầu: **10k–15k ảnh** có chú thích các tag đầy đủ.
+- Limited number of oil painting reference images  
+- Potential overfitting on common landscape patterns  
+- Not optimized for portrait generation  
 
 ---
 
-## Mô hình & Quy trình huấn luyện
+## Future Work
 
-**Kiến trúc:** Stable Diffusion
-
-**Quy trình:**
-1. Thu thập dữ liệu thực tế (chứa ảnh và tag )
-2. Sử dụng các mô hình chuyển đổi từ ảnh thực tế sang sơn dầu.
-3. Tiền xử lý ảnh → chuẩn hóa size & augment.
-4. Mã hóa prompt bằng CLIP text encoder.
-5. Huấn luyện/Finetune Diffusion trên dataset phong cách sơn dầu.
-6. Lưu checkpoint theo các mốc (baseline, mid, final) và đánh giá mô hinh.
-
-**Hyperparameters khuyến nghị :**
-- Batch size: (8–64)
-- Learning rate: 1e-5 – 5e-5 
-- Scheduler: AdamW
-- Steps: 5k–50k 
-
+- Expand oil painting dataset  
+- Experiment with SDXL-based fine-tuning  
+- Region-specific style adaptation  
+- Public demo deployment (e.g., HuggingFace Spaces)
 
 ---
 
-## Triển khai & Giao diện người dùng
+## License
 
-**Yêu cầu cơ bản:**
-- Endpoint text-to-image: POST /generate
-- Endpoint image-to-image: POST /img2img
-- Dashboard: xem lịch sử, so sánh các phiên bản checkpoint, lưu metadata.
-
-**Tính năng UX dự kiến:**
-- Thanh trượt điều chỉnh `guidance_scale`, `strength`, `seed`.
-- Gallery mẫu, chức năng download, và form feedback (thẩm mỹ/độ phù hợp).
+License information will be specified in a future update.
 
 ---
 
-## Đánh giá & Metrics
+## Team
 
-**Metrics tự động:**
-- FID / KID: so sánh phân phối với tập ảnh thực.
-- IS (Inception Score): tham khảo (cần cẩn trọng với domain nghệ thuật).
-
-**Đánh giá con người:**
-- Bảng khảo sát đánh giá tính sơn dầu, phù hợp prompt, và tính thẩm mỹ.
-
-**Mục tiêu:**
-- Có báo cáo so sánh baseline vs finetuned (hình ảnh minh họa + số liệu).
-
----
-
-## Tiến độ thực hiện (5 tuần)
-
-**Tuần 1 — Thu thập & Lên kế hoạch (Được diễn ra xuyên suốt các tuần )**
-- Thu thập ảnh, thiết kế schema metadata, thống nhất chuẩn tag.
-- Deliverable: dataset thô & schema metadata.
-- Mục tiêu : 15k ảnh được sinh với tổng hợp đầy đủ tỉnh thành Việt Nam
-
-**Tuần 2 — Tiền xử lý & Môi trường**
-- Tiền xử lý ảnh, chia train/val/test, chuẩn bị environment GPU.
-- Deliverable: dataset sạch & tập cấu hình huấn luyện.
-
-**Tuần 3 — Finetune & Thử nghiệm**
-- Finetune , thử image-to-image chuyển sơn dầu sử dụng CycleGAN với 3 mô hình pretrain khác nhau
-- Deliverable: checkpoints & gallery demo.
-
-**Tuần 4 — Triển khai demo & Đánh giá**
-- Triển khai web demo, thu thập feedback và tính metrics.
-- Deliverable: demo nội bộ + báo cáo đánh giá sơ bộ.
-
-**Tuần 5 — Hoàn thiện báo cáo & Trình bày**
-- Tinh chỉnh mô hình, chuẩn hóa kết quả, hoàn thiện README + slide.
-- Deliverable: báo cáo hoàn chỉnh, slide & demo.
-
----
-
-## Đóng góp nhóm
-
-1. **Nguyễn Đăng Thực (Leader)** — Thu thập dữ liệu; chạy thử nghiệm mô hình diffusion và đánh giá các chỉ số chất lượng.
-2. **Dương Ngọc Tiến** — Thu thập dữ liệu thực tế; phát triển web server (API, UI demo).
-3. **Nguyễn Xuân Khánh** — Thu thập dữ liệu; tổng hợp, phân tích hình ảnh và và thống kê dữ liệu
-4. **Nguyễn Khánh Toàn** — Thu thập dữ liệu AI sinh (vd: Gemini,...), tiền xử lý ảnh, thống kê dữ liệu và hỗ trợ chạy thử nghiệm mô hình.
-
----
-
-## Kết luận & Hướng phát triển tiếp theo
-
-Trong giai đoạn đầu, trọng tâm của nhóm là xây dựng **bộ dữ liệu chất lượng** làm nền tảng cho mọi cải tiến mô hình. Sử dụng Stable Diffusion làm core cho phép tận dụng cộng đồng và checkpoint sẵn có, đồng thời triển khai LoRA/DreamBooth(dự kiến) để tối ưu phong cách sơn dầu mà không làm mất tính tổng quát.
-
-**Hướng mở rộng:**
-
----
-
-## Tài liệu & Liên hệ
-
----
-
+Vietnamese Oil Painting Generator Team  
