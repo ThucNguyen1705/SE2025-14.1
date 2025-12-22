@@ -3,7 +3,7 @@
 > **Text-to-Image AI** — Tạo tranh sơn dầu nghệ thuật từ mô tả văn bản và ảnh thực tế, lấy cảm hứng từ cảnh quan và văn hóa Việt Nam.
 
 ---
-**Trạng thái:** 🔄Thu thập dữ liệu và xây dựng mô hình chuyển đổi 
+**Trạng thái:** Thu thập dữ liệu và xây dựng mô hình chuyển đổi 
 
 **Công nghệ chính:** Stable Diffusion · CLIP · Python · PyTorch · FastAPI/Flask 
 
@@ -161,10 +161,10 @@ Các thành phần chính:
 
 ## Đóng góp nhóm
 
-1. **Nguyễn Đăng Thực (Leader)** — Thu thập dữ liệu; chạy thử nghiệm mô hình diffusion; chuyển hóa ảnh thực tế sang tranh sơn dầu.
+1. **Nguyễn Đăng Thực (Leader)** — Thu thập dữ liệu; chạy thử nghiệm mô hình diffusion và đánh giá các chỉ số chất lượng.
 2. **Dương Ngọc Tiến** — Thu thập dữ liệu thực tế; phát triển web server (API, UI demo).
 3. **Nguyễn Xuân Khánh** — Thu thập dữ liệu; tổng hợp, phân tích hình ảnh và và thống kê dữ liệu
-4. **Nguyễn Khánh Toàn** — Thu thập dữ liệu AI sinh (vd: Gemini,...); thu thập tranh sơn dầu, tiền xử lý ảnh,hỗ trợ chạy thử nghiệm và đánh giá các chỉ số chất lượng (metrics).
+4. **Nguyễn Khánh Toàn** — Thu thập dữ liệu AI sinh (vd: Gemini,...), tiền xử lý ảnh, thống kê dữ liệu và hỗ trợ chạy thử nghiệm mô hình.
 
 ---
 
