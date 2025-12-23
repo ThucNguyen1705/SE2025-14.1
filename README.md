@@ -34,7 +34,7 @@ Mô hình được huấn luyện trên bộ dữ liệu kết hợp giữa ản
 Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang tính hội họa, trong đó nét cọ được thể hiện rõ ràng với texture đặc trưng của sơn dầu, màu sắc hài hòa thiên về tông ấm và ánh sáng mang tính cảm xúc thay vì tái hiện chân thực như ảnh chụp. Chi tiết trong ảnh được giản lược có chủ đích nhằm nhấn mạnh bố cục tổng thể và cảm giác không gian, cho phép sai lệch nhỏ về hình học để giữ tính nghệ thuật. Phong cách này được duy trì nhất quán giữa các ảnh sinh ra, ngay cả khi bối cảnh thay đổi, đồng thời được kết hợp chặt chẽ với nội dung phong cảnh và không gian văn hóa Việt Nam nhằm tạo ra các tác phẩm tranh sơn dầu mang bản sắc Việt.
 
 ---
-## Dataset (Dữ liệu)
+## Dataset 
 
 ### Tổng quan dataset
 
@@ -45,7 +45,7 @@ Bộ dữ liệu huấn luyện được xây dựng nhằm phục vụ đồng 
 
 Tổng số ảnh sử dụng cho huấn luyện là khoảng **1.300 ảnh**, trong đó khoảng **100 ảnh AI-generated** và **1.200 ảnh thực tế**.
 
----
+
 
 ### Tiền xử lý dữ liệu
 
@@ -56,7 +56,6 @@ Sau khi thu thập, dữ liệu ảnh được đưa qua các bước tiền x�
 - Lọc bỏ các ảnh có chất lượng thấp hoặc không phù hợp
 - Chuẩn hóa định dạng dữ liệu đầu vào tương thích với pipeline huấn luyện Stable Diffusion
 
----
 
 ### Gán nhãn (Captioning)
 
@@ -66,7 +65,7 @@ Mỗi ảnh trong dataset được gán một caption văn bản để phục v�
 - Caption tập trung mô tả cả **nội dung phong cảnh** và **đặc trưng nghệ thuật** liên quan đến tranh sơn dầu
 - Các caption được kiểm soát và chỉnh sửa ở mức cơ bản nhằm giảm nhiễu và đảm bảo phù hợp với mục tiêu huấn luyện
 
-## Training (Huấn luyện)
+## Training 
 
 ### Lựa chọn mô hình nền
 
@@ -78,7 +77,6 @@ Dự án sử dụng **Stable Diffusion XL (SDXL)** làm mô hình nền cho qu�
 
 Những đặc điểm này giúp SDXL trở thành lựa chọn phù hợp để học đồng thời **phong cách tranh sơn dầu** và **nội dung phong cảnh Việt Nam**.
 
----
 
 ### Phương pháp fine-tune
 
@@ -91,7 +89,6 @@ Các lý do chính để lựa chọn LoRA bao gồm:
 - Dễ dàng lưu trữ, chia sẻ và triển khai mô hình sau khi huấn luyện.
 - Cho phép tiếp tục fine-tune hoặc kết hợp nhiều phong cách trong các giai đoạn sau.
 
----
 
 ### Cấu hình huấn luyện
 
