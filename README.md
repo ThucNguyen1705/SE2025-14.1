@@ -52,7 +52,7 @@ Dự án tập trung vào bài toán sinh ảnh Text-to-Image với phong cách 
 ---
 ## Dataset (Dữ liệu)
 
-### 1. Tổng quan dataset
+### Tổng quan dataset
 
 Bộ dữ liệu huấn luyện được xây dựng nhằm phục vụ đồng thời hai mục tiêu: học **phong cách tranh sơn dầu** và học **ngữ nghĩa phong cảnh Việt Nam**. Dataset bao gồm hai nhóm dữ liệu chính:
 
@@ -63,7 +63,7 @@ Tổng số ảnh sử dụng cho huấn luyện là khoảng **1.300 ảnh**, t
 
 ---
 
-### 2. Tiền xử lý dữ liệu
+### Tiền xử lý dữ liệu
 
 Sau khi thu thập, dữ liệu ảnh được đưa qua các bước tiền xử lý nhằm đảm bảo tính nhất quán và chất lượng cho quá trình huấn luyện:
 
@@ -74,7 +74,7 @@ Sau khi thu thập, dữ liệu ảnh được đưa qua các bước tiền x�
 
 ---
 
-### 3. Gán nhãn (Captioning)
+### Gán nhãn (Captioning)
 
 Mỗi ảnh trong dataset được gán một caption văn bản để phục vụ huấn luyện theo cơ chế text-to-image:
 
@@ -122,13 +122,11 @@ Các thông số huấn luyện chi tiết (learning rate, batch size, số bư�
 - [x] Tiền xử lý dữ liệu
 - [x] Gán nhãn ảnh
 - [x] Fine-tune LoRA ban đầu
-- [ ] Tinh chỉnh siêu tham số
+- [X] Tinh chỉnh siêu tham số
 - [ ] Đánh giá bằng metric
 - [ ] Hoàn thiện demo và tài liệu
 
 ---
 
-## Usage (Sử dụng)
-
-Ví dụ prompt:
+## Demo
 
