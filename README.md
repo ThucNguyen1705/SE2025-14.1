@@ -99,6 +99,15 @@ Mỗi ảnh trong dataset được gán một caption văn bản để phục v�
 - Caption tập trung mô tả cả **nội dung phong cảnh** và **đặc trưng nghệ thuật** liên quan đến tranh sơn dầu
 - Các caption được kiểm soát và chỉnh sửa ở mức cơ bản nhằm giảm nhiễu và đảm bảo phù hợp với mục tiêu huấn luyện
 
+### Thông kê (analytics)
+<p align="center">
+  <img src="analytics data/analytics_canh_quan.png" width="45%" />
+  <img src="analytics data/analytics_vung_mien.png" width="45%" />
+</p>
+<p align="center">
+  <img src="analytics data/length_token.png" width="100%" />
+</p>
+
 ## Training 
 
 ### Lựa chọn mô hình nền
