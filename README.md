@@ -38,11 +38,9 @@ Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang t
 
 Pipeline của hệ thống được thiết kế theo hướng xử lý tuần tự từ dữ liệu đầu vào đến đầu ra hình ảnh, bao gồm các thành phần chính sau:
 
-1. **Input Data**  
-   Ảnh đầu vào bao gồm hai nguồn: ảnh sinh bởi AI (định hướng phong cách tranh sơn dầu) và ảnh thực tế phong cảnh Việt Nam (định hướng nội dung và bố cục).
+1. **Input Data**  Ảnh đầu vào bao gồm hai nguồn: ảnh sinh bởi AI (định hướng phong cách tranh sơn dầu) và ảnh thực tế phong cảnh Việt Nam (định hướng nội dung và bố cục).
 
-2. **Data Preprocessing**  
-   Dữ liệu ảnh được chuẩn hóa kích thước, định dạng và chất lượng. Ảnh AI-generated được xử lý bổ sung nhằm đảm bảo tính đồng nhất về phong cách trước khi đưa vào huấn luyện.
+2. **Data Preprocessing**  Dữ liệu ảnh được chuẩn hóa kích thước, định dạng và chất lượng. Ảnh AI-generated được xử lý bổ sung nhằm đảm bảo tính đồng nhất về phong cách trước khi đưa vào huấn luyện.
 
 3. **Caption Generation**  
    Mỗi ảnh được gán caption văn bản bằng mô hình BLIP-2. Caption đóng vai trò làm tín hiệu giám sát cho quá trình huấn luyện text-to-image.
