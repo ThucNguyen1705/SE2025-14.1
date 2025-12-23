@@ -35,38 +35,37 @@ Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang t
 
 ---
 ## Pipeline (Quy trình kỹ thuật)
-## Pipeline (Quy trình kỹ thuật)
 
 ```text
-            ┌───────────────┐
-            │   Dataset     │
-            │ (Images +     │
-            │  Captions)    │
-            └───────┬───────┘
-                    │
-                    ▼
-        ┌────────────────────┐
-        │  Data Preprocessing│
-        │  & Captioning      │
-        │  (BLIP-2)          │
-        └───────┬────────────┘
-                    │
-                    ▼
-        ┌────────────────────┐
-        │  SDXL + LoRA       │
-        │  Fine-tuning       │
-        └───────┬────────────┘
-                    │
-                    ▼
-        ┌────────────────────┐
-        │  Image Generation  │
-        │  (Oil Painting)    │
-        └───────┬────────────┘
-                    │
-                    ▼
-        ┌────────────────────┐
-        │  Web Demo          │
-        └────────────────────┘
+ ┌───────────────┐
+│   Dataset     │
+│ (Images +     │
+│  Captions)    │
+└───────┬───────┘
+        │
+        ▼
+┌────────────────────┐
+│  Data Preprocessing│
+│  & Captioning      │
+│  (BLIP-2)          │
+└───────┬────────────┘
+        │
+        ▼
+┌────────────────────┐
+│  SDXL + LoRA       │
+│  Fine-tuning       │
+└───────┬────────────┘
+        │
+        ▼
+┌────────────────────┐
+│  Image Generation  │
+│  (Oil Painting)   │
+└───────┬────────────┘
+        │
+        ▼
+┌────────────────────┐
+│  Web Demo          │
+└────────────────────┘
 ```  
 ---
 ## Dataset 
