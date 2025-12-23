@@ -14,7 +14,7 @@
 
 ---
 
-## Overview (Tổng quan)
+## Overview 
 
 Vietnamese Oil Painting Generator là dự án sinh ảnh Text-to-Image dựa trên mô hình Stable Diffusion, được fine-tune bằng phương pháp LoRA, với mục tiêu tạo ra các hình ảnh mang phong cách tranh sơn dầu gắn liền với phong cảnh, địa danh và không gian văn hóa Việt Nam.
 
@@ -29,11 +29,10 @@ Mô hình được huấn luyện trên bộ dữ liệu kết hợp giữa ản
 *Kết quả của dự án là một mô hình fine-tune nhẹ, dễ triển khai, có khả năng sinh ảnh từ mô tả văn bản tiếng Việt, phục vụ cho mục đích nghiên cứu, trình diễn demo và mở rộng sang các ứng dụng sáng tạo nội dung trong tương lai.*
 ---
 
-## Goals (Mục tiêu)
+## Goals 
 Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang tính hội họa, trong đó nét cọ được thể hiện rõ ràng với texture đặc trưng của sơn dầu, màu sắc hài hòa thiên về tông ấm và ánh sáng mang tính cảm xúc thay vì tái hiện chân thực như ảnh chụp. Chi tiết trong ảnh được giản lược có chủ đích nhằm nhấn mạnh bố cục tổng thể và cảm giác không gian, cho phép sai lệch nhỏ về hình học để giữ tính nghệ thuật. Phong cách này được duy trì nhất quán giữa các ảnh sinh ra, ngay cả khi bối cảnh thay đổi, đồng thời được kết hợp chặt chẽ với nội dung phong cảnh và không gian văn hóa Việt Nam nhằm tạo ra các tác phẩm tranh sơn dầu mang bản sắc Việt.
 
-
-## Objectives (Mục tiêu cụ thể)
+## Objectives 
 
 - Thu thập bộ dữ liệu kết hợp ảnh AI sinh và ảnh thực tế
 - Chuẩn hóa và tiền xử lý dữ liệu ảnh
@@ -44,7 +43,7 @@ Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang t
 
 ---
 
-## Scope (Phạm vi)
+## Scope 
 
 - Bài toán: Text-to-Image
 - Miền nội dung: phong cảnh, địa danh, môi trường Việt Nam
@@ -54,7 +53,7 @@ Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang t
 
 ---
 
-## Dataset / Inputs (Dữ liệu đầu vào)
+## Dataset / Inputs 
 
 Dữ liệu huấn luyện được xây dựng theo **hai nhóm mục tiêu rõ ràng**:
 
@@ -71,7 +70,7 @@ Dữ liệu huấn luyện được xây dựng theo **hai nhóm mục tiêu rõ
 ➡️ Tổng số ảnh huấn luyện: **1.436 ảnh**
 
 ---
-## Data Processing (Tiền xử lý dữ liệu)
+## Data Processing 
 
 Quy trình tiền xử lý được thiết kế nhằm đảm bảo **tính nhất quán về phong cách và chất lượng dữ liệu**:
 
@@ -82,7 +81,7 @@ Quy trình tiền xử lý được thiết kế nhằm đảm bảo **tính nh�
 
 ---
 
-## Labeling / Captioning (Gán nhãn)
+## Labeling / Captioning 
 
 - Mỗi ảnh được gán một caption văn bản
 - Sử dụng mô hình **BLIP-2** để tự động sinh caption
@@ -93,7 +92,7 @@ Quy trình tiền xử lý được thiết kế nhằm đảm bảo **tính nh�
 
 ---
 
-## Methodology (Phương pháp)
+## Methodology 
 
 Quy trình tổng thể của dự án bao gồm:
 
@@ -106,7 +105,7 @@ Quy trình tổng thể của dự án bao gồm:
 
 ---
 
-## Training (Huấn luyện)
+## Training 
 
 - Phương pháp fine-tune: **LoRA (Low-Rank Adaptation)**
 - Framework: Stable Diffusion
