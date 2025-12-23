@@ -20,9 +20,9 @@ Vietnamese Oil Painting Generator là dự án sinh ảnh Text-to-Image dựa tr
 
 Dự án được xây dựng từ nhận định rằng các mô hình sinh ảnh phổ biến hiện nay tuy có khả năng tạo ảnh nghệ thuật tốt, nhưng thường chưa thể hiện rõ bản sắc thị giác của Việt Nam, đặc biệt trong các phong cách hội họa truyền thống như tranh sơn dầu. Do đó, dự án tập trung vào việc giúp mô hình đồng thời học được:
 
-Phong cách nghệ thuật (nét cọ, texture, màu sắc đặc trưng của tranh sơn dầu)
+- Phong cách nghệ thuật (nét cọ, texture, màu sắc đặc trưng của tranh sơn dầu)
 
-Ngữ nghĩa nội dung (bố cục, cảnh quan và đặc trưng không gian Việt Nam)
+- Ngữ nghĩa nội dung (bố cục, cảnh quan và đặc trưng không gian Việt Nam)
 
 Mô hình được huấn luyện trên bộ dữ liệu kết hợp giữa ảnh sinh bởi AI (để định hình phong cách) và ảnh thực tế phong cảnh Việt Nam (để học nội dung), từ đó đạt được khả năng sinh ảnh nhất quán về phong cách nhưng đa dạng về bối cảnh.
 
