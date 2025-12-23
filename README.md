@@ -26,18 +26,41 @@ Ngữ nghĩa nội dung (bố cục, cảnh quan và đặc trưng không gian V
 
 Mô hình được huấn luyện trên bộ dữ liệu kết hợp giữa ảnh sinh bởi AI (để định hình phong cách) và ảnh thực tế phong cảnh Việt Nam (để học nội dung), từ đó đạt được khả năng sinh ảnh nhất quán về phong cách nhưng đa dạng về bối cảnh.
 
-Kết quả của dự án là một mô hình fine-tune nhẹ, dễ triển khai, có khả năng sinh ảnh từ mô tả văn bản tiếng Việt, phục vụ cho mục đích nghiên cứu, trình diễn demo và mở rộng sang các ứng dụng sáng tạo nội dung trong tương lai.
+*Kết quả của dự án là một mô hình fine-tune nhẹ, dễ triển khai, có khả năng sinh ảnh từ mô tả văn bản tiếng Việt, phục vụ cho mục đích nghiên cứu, trình diễn demo và mở rộng sang các ứng dụng sáng tạo nội dung trong tương lai.*
 ---
 
 ## Goals (Mục tiêu)
+Phong cách hình ảnh mà mô hình hướng tới là **tranh sơn dầu mang tính hội họa**, ưu tiên cảm xúc và biểu đạt nghệ thuật thay vì tái hiện chân thực tuyệt đối như ảnh chụp.
 
-- Học được đặc trưng thị giác của tranh sơn dầu (nét cọ, texture, bảng màu)
-- Duy trì tính nhất quán phong cách trên nhiều bối cảnh khác nhau
-- Biểu diễn chính xác nội dung phong cảnh và địa danh Việt Nam
-- Xây dựng mô hình fine-tune nhẹ, hiệu quả bằng LoRA
-- Đảm bảo pipeline huấn luyện có thể mở rộng và tái sử dụng
+Các đặc trưng phong cách chính bao gồm:
 
----
+### 1. Nét cọ và texture
+- Nét cọ rõ ràng, có chiều hướng và độ dày đặc trưng
+- Bề mặt tranh thể hiện **texture sơn dầu**, tạo cảm giác lớp sơn chồng lên nhau
+- Tránh bề mặt quá mịn hoặc mang cảm giác “digital”
+
+### 2. Màu sắc và ánh sáng
+- Bảng màu hài hòa, thiên về tông ấm
+- Màu sắc mang tính hội họa, không quá bão hòa
+- Ánh sáng được xử lý theo hướng cảm xúc, không thuần vật lý như ảnh chụp
+
+### 3. Mức độ giản lược và trừu tượng
+- Chi tiết được giản lược có chủ đích
+- Ưu tiên bố cục tổng thể và cảm giác không gian
+- Cho phép sai lệch nhỏ về hình học để giữ tính nghệ thuật
+
+### 4. Tính nhất quán phong cách
+- Phong cách tranh sơn dầu được duy trì ổn định giữa các ảnh sinh ra
+- Khi thay đổi bối cảnh (làng quê, núi rừng, sông nước…), phong cách không bị phá vỡ
+- Hạn chế hiện tượng trôi style giữa các prompt khác nhau
+
+### 5. Gắn kết phong cách với nội dung Việt Nam
+- Phong cách hội họa được kết hợp chặt chẽ với:
+  - Phong cảnh tự nhiên Việt Nam
+  - Địa danh và không gian văn hóa đặc trưng
+- Mục tiêu không chỉ là tạo tranh sơn dầu đẹp, mà là **tranh sơn dầu mang bản sắc Việt Nam**
+
+Thông qua việc huấn luyện trên tập dữ liệu kết hợp giữa **ảnh sinh bởi AI (định hướng phong cách)** và **ảnh thực tế phong cảnh Việt Nam (định hướng nội dung)**, mô hình đạt được khả năng sinh ảnh **nhất quán về phong cách nhưng đa dạng về bối cảnh**.
 
 ## Objectives (Mục tiêu cụ thể)
 
