@@ -34,25 +34,39 @@ Mô hình được huấn luyện trên bộ dữ liệu kết hợp giữa ản
 Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang tính hội họa, trong đó nét cọ được thể hiện rõ ràng với texture đặc trưng của sơn dầu, màu sắc hài hòa thiên về tông ấm và ánh sáng mang tính cảm xúc thay vì tái hiện chân thực như ảnh chụp. Chi tiết trong ảnh được giản lược có chủ đích nhằm nhấn mạnh bố cục tổng thể và cảm giác không gian, cho phép sai lệch nhỏ về hình học để giữ tính nghệ thuật. Phong cách này được duy trì nhất quán giữa các ảnh sinh ra, ngay cả khi bối cảnh thay đổi, đồng thời được kết hợp chặt chẽ với nội dung phong cảnh và không gian văn hóa Việt Nam nhằm tạo ra các tác phẩm tranh sơn dầu mang bản sắc Việt.
 
 ---
-## Pipeline 
+## Pipeline (Quy trình kỹ thuật)
 
-Pipeline của hệ thống được thiết kế theo hướng xử lý tuần tự từ dữ liệu đầu vào đến đầu ra hình ảnh, bao gồm các thành phần chính sau:
+```text
+┌───────────────┐
+│   Dataset     │
+│ (Images +     │
+│  Captions)    │
+└───────┬───────┘
+        │
+        ▼
+┌────────────────────┐
+│  Data Preprocessing│
+│  & Captioning      │
+│  (BLIP-2)          │
+└───────┬────────────┘
+        │
+        ▼
+┌────────────────────┐
+│  SDXL + LoRA       │
+│  Fine-tuning       │
+└───────┬────────────┘
+        │
+        ▼
+┌────────────────────┐
+│  Image Generation  │
+│  (Oil Painting)   │
+└───────┬────────────┘
+        │
+        ▼
+┌────────────────────┐
+│  Web Demo          │
+└────────────────────┘
 
-1. **Input Data**  Ảnh đầu vào bao gồm hai nguồn: ảnh sinh bởi AI (định hướng phong cách tranh sơn dầu) và ảnh thực tế phong cảnh Việt Nam (định hướng nội dung và bố cục).
-
-2. **Data Preprocessing**  Dữ liệu ảnh được chuẩn hóa kích thước, định dạng và chất lượng. Ảnh AI-generated được xử lý bổ sung nhằm đảm bảo tính đồng nhất về phong cách trước khi đưa vào huấn luyện.
-
-3. **Caption Generation**  
-   Mỗi ảnh được gán caption văn bản bằng mô hình BLIP-2. Caption đóng vai trò làm tín hiệu giám sát cho quá trình huấn luyện text-to-image.
-
-4. **Model Fine-tuning**  
-   Stable Diffusion XL được fine-tune bằng LoRA, trong đó các tham số thích ứng được học từ cặp dữ liệu (caption, image) để mô hình tiếp thu phong cách tranh sơn dầu và ngữ nghĩa phong cảnh Việt Nam.
-
-5. **Inference**  
-   Sau khi huấn luyện, mô hình nhận prompt văn bản tiếng Việt làm đầu vào và sinh ra hình ảnh phong cách tranh sơn dầu tương ứng.
-
-6. **Web Demo Deployment**  
-   Mô hình được tích hợp vào giao diện web demo, cho phép người dùng nhập prompt và quan sát kết quả sinh ảnh theo thời gian thực.
 
 ---
 ## Dataset 
