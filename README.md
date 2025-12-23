@@ -99,13 +99,27 @@ Mỗi ảnh trong dataset được gán một caption văn bản để phục v�
 - Caption tập trung mô tả cả **nội dung phong cảnh** và **đặc trưng nghệ thuật** liên quan đến tranh sơn dầu
 - Các caption được kiểm soát và chỉnh sửa ở mức cơ bản nhằm giảm nhiễu và đảm bảo phù hợp với mục tiêu huấn luyện
 
-### Thông kê (analytics)
+## 📊 Thống kê Dữ liệu (Analytics)
+
+Dưới đây là các biểu đồ phân tích sự phân bố của dữ liệu hình ảnh và chú thích (caption) trong tập dữ liệu.
+
+### 1. Phân bố theo Cảnh quan và Vùng miền
 <p align="center">
-  <img src="analytics data/analytics_canh_quan.png" width="45%" />
-  <img src="analytics data/analytics_vung_mien.png" width="45%" />
+  <img src="analytics data/analytics_canh_quan.png" width="48%" alt="Thống kê Cảnh quan" style="margin-right: 2%;" />
+  <img src="analytics data/analytics_vung_mien.png" width="48%" alt="Thống kê Vùng miền" />
 </p>
 <p align="center">
-  <img src="analytics data/length_token.png" width="100%" />
+  <i>(Trái: Số lượng ảnh theo loại cảnh quan được phân loại tự động. Phải: Sự phân bố ảnh theo các vùng miền địa lý Việt Nam.)</i>
+</p>
+
+<br>
+
+### 2. Phân bố độ dài chú thích (Caption Length)
+<p align="center">
+  <img src="analytics data/length_token.png" width="90%" alt="Phân bố độ dài token" style="border: 1px solid #ddd; border-radius: 8px; padding: 10px;" />
+</p>
+<p align="center">
+  <i>(Biểu đồ histogram thể hiện tần suất số lượng token (độ dài từ) trong các câu mô tả ảnh. Đa số chú thích có độ dài từ 10 đến 30 token.)</i>
 </p>
 
 ## Training 
