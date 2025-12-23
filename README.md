@@ -82,59 +82,39 @@ Mỗi ảnh trong dataset được gán một caption văn bản để phục v�
 - Caption tập trung mô tả cả **nội dung phong cảnh** và **đặc trưng nghệ thuật** liên quan đến tranh sơn dầu
 - Các caption được kiểm soát và chỉnh sửa ở mức cơ bản nhằm giảm nhiễu và đảm bảo phù hợp với mục tiêu huấn luyện
 
----
+## Training (Huấn luyện)
 
+### Lựa chọn mô hình nền
 
-## Methodology 
+Dự án sử dụng **Stable Diffusion XL (SDXL)** làm mô hình nền cho quá trình fine-tune. Việc lựa chọn SDXL xuất phát từ các lý do chính sau:
 
-Quy trình tổng thể của dự án bao gồm:
+- SDXL có khả năng biểu diễn **chi tiết không gian và bố cục** tốt hơn so với các phiên bản Stable Diffusion trước, phù hợp với bài toán sinh ảnh phong cảnh.
+- Chất lượng hình ảnh đầu ra cao hơn, đặc biệt ở các cảnh có chiều sâu, ánh sáng phức tạp và nhiều thành phần thị giác.
+- Khả năng tổng quát tốt trên các prompt dài và mô tả giàu ngữ nghĩa, bao gồm mô tả bằng tiếng Việt.
 
-1. Thu thập dữ liệu (ảnh AI sinh + ảnh thực tế Việt Nam)
-2. Tiền xử lý và chuẩn hóa dữ liệu
-3. Gán nhãn tự động bằng BLIP-2
-4. Thiết lập môi trường huấn luyện
-5. Fine-tune Stable Diffusion bằng LoRA
-6. Sinh ảnh và đánh giá kết quả định tính
+Những đặc điểm này giúp SDXL trở thành lựa chọn phù hợp để học đồng thời **phong cách tranh sơn dầu** và **nội dung phong cảnh Việt Nam**.
 
 ---
 
-## Training 
+### Phương pháp fine-tune
 
-- Phương pháp fine-tune: **LoRA (Low-Rank Adaptation)**
-- Framework: Stable Diffusion
+Mô hình được fine-tune bằng phương pháp **LoRA (Low-Rank Adaptation)** thay vì huấn luyện lại toàn bộ mô hình, nhằm đạt được sự cân bằng giữa hiệu quả và chi phí huấn luyện.
 
-### Training Configuration
-*(Thông số chi tiết sẽ được cập nhật sau)*
+Các lý do chính để lựa chọn LoRA bao gồm:
 
-- Learning rate: TBD  
-- Batch size: TBD  
-- Số bước / epochs: TBD  
-- LoRA rank: TBD  
-
-### Evaluation Metrics
-*(Các metric đánh giá sẽ được bổ sung trong giai đoạn tiếp theo)*
+- Giảm đáng kể số lượng tham số cần huấn luyện, phù hợp với quy mô dataset và tài nguyên tính toán.
+- Giữ nguyên trọng số gốc của mô hình nền, giúp hạn chế hiện tượng mất khả năng tổng quát.
+- Dễ dàng lưu trữ, chia sẻ và triển khai mô hình sau khi huấn luyện.
+- Cho phép tiếp tục fine-tune hoặc kết hợp nhiều phong cách trong các giai đoạn sau.
 
 ---
 
-## Results & Analysis (Kết quả và phân tích)
+### Cấu hình huấn luyện
 
-Các kết quả sinh ảnh cho thấy:
-
-- **Phong cách tranh sơn dầu được học một cách nhất quán**:
-  - Nét cọ rõ, dày và có chiều sâu
-  - Texture bề mặt tranh ổn định giữa các ảnh
-  - Màu sắc mang tính hội họa, không mang cảm giác ảnh chụp
-
-- **Khả năng tổng quát tốt trên nhiều bối cảnh**:
-  - Phong cảnh nông thôn, làng quê
-  - Ruộng bậc thang, sông nước, núi đá vôi
-  - Không gian văn hóa và sinh hoạt Việt Nam
-
-- **Giữ ngữ nghĩa tốt so với prompt đầu vào**:
-  - Bố cục tiền cảnh – trung cảnh – hậu cảnh rõ ràng
-  - Các yếu tố đặc trưng Việt Nam được thể hiện chính xác
+Các thông số huấn luyện chi tiết (learning rate, batch size, số bước huấn luyện, LoRA rank, v.v.) sẽ được cập nhật sau khi hoàn tất quá trình thử nghiệm và đánh giá.
 
 ---
+
 
 ## Milestones / Roadmap (Lộ trình)
 
