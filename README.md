@@ -131,15 +131,8 @@ Các thông số huấn luyện chi tiết (learning rate, batch size, số bư�
 ---
 
 
-## Milestones / Roadmap (Lộ trình)
+## Kết Quả
 
-- [x] Thu thập dữ liệu
-- [x] Tiền xử lý dữ liệu
-- [x] Gán nhãn ảnh
-- [x] Fine-tune LoRA ban đầu
-- [X] Tinh chỉnh siêu tham số
-- [ ] Đánh giá bằng metric
-- [ ] Hoàn thiện demo và tài liệu
 
 ---
 
