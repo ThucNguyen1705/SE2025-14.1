@@ -79,7 +79,7 @@ Bộ dữ liệu huấn luyện được xây dựng nhằm phục vụ đồng 
 
 Tổng số ảnh sử dụng cho huấn luyện là khoảng **1.300 ảnh**, trong đó khoảng **100 ảnh AI-generated** và **1.200 ảnh thực tế**.
 
-
+* **Link dữ liệu:** [Truy cập Kaggle Dataset](https://www.kaggle.com/datasets/nguyendangthuc11/data-final)
 
 ### Tiền xử lý dữ liệu
 
@@ -168,7 +168,9 @@ Các thông số huấn luyện chi tiết (learning rate, batch size, số bư�
 * **Alpha:** `32` (Scaling factor = 2x Rank)
 * **Dropout:** `0.05`
 * **Target Modules:** `q_proj`, `v_proj`, `k_proj`, `o_proj`
-# Hướng dẫn setup và chạy web
+* **Link checkpoint Huấn :** [Truy cập Kaggle Model]([https://www.kaggle.com/datasets/nguyendangthuc11/data-final](https://www.kaggle.com/models/nguyendangthuc11/check-point-stablediffusion))
+
+### Hướng dẫn setup và chạy web
 Để chạy dự án, bạn cần mở 2 cửa sổ Terminal: một cho Backend và một cho Frontend.
 
 Bước 1: Di chuyển vào thư mục backend**
