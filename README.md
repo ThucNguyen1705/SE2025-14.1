@@ -30,8 +30,11 @@ Mô hình được huấn luyện trên bộ dữ liệu kết hợp giữa ản
 ---
 
 ## Goals 
+
 Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang tính hội họa, trong đó nét cọ được thể hiện rõ ràng với texture đặc trưng của sơn dầu, màu sắc hài hòa thiên về tông ấm và ánh sáng mang tính cảm xúc thay vì tái hiện chân thực như ảnh chụp. Chi tiết trong ảnh được giản lược có chủ đích nhằm nhấn mạnh bố cục tổng thể và cảm giác không gian, cho phép sai lệch nhỏ về hình học để giữ tính nghệ thuật. Phong cách này được duy trì nhất quán giữa các ảnh sinh ra, ngay cả khi bối cảnh thay đổi, đồng thời được kết hợp chặt chẽ với nội dung phong cảnh và không gian văn hóa Việt Nam nhằm tạo ra các tác phẩm tranh sơn dầu mang bản sắc Việt.
+
 ---
+
 ## Objectives 
 
 - Xây dựng bộ dữ liệu huấn luyện có định hướng rõ ràng, kết hợp giữa ảnh sinh bởi AI nhằm giúp mô hình học phong cách tranh sơn dầu và ảnh thực tế phong cảnh Việt Nam nhằm cung cấp ngữ nghĩa nội dung và bố cục không gian.
