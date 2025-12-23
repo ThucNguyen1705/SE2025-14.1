@@ -50,45 +50,40 @@ Dự án tập trung vào bài toán sinh ảnh Text-to-Image với phong cách 
 
 
 ---
+## Dataset (Dữ liệu)
 
-## Dataset / Inputs 
+### 1. Tổng quan dataset
 
-Dữ liệu huấn luyện được xây dựng theo **hai nhóm mục tiêu rõ ràng**:
+Bộ dữ liệu huấn luyện được xây dựng nhằm phục vụ đồng thời hai mục tiêu: học **phong cách tranh sơn dầu** và học **ngữ nghĩa phong cảnh Việt Nam**. Dataset bao gồm hai nhóm dữ liệu chính:
 
-### 1. Ảnh sinh bởi AI
-- Mục đích: cung cấp thông tin về phong cách tranh sơn dầu
-- Số lượng: 130 ảnh
-- Vai trò: học texture, nét cọ và bảng màu
+- **Ảnh sinh bởi AI**: được sử dụng để định hướng phong cách, giúp mô hình nhận diện và học các đặc trưng thị giác của tranh sơn dầu như nét cọ, texture và bảng màu.
+- **Ảnh thực tế phong cảnh Việt Nam**: được sử dụng để cung cấp thông tin ngữ nghĩa và bố cục, bao gồm các danh lam thắng cảnh và địa danh trên khắp 63 tỉnh thành Việt Nam.
 
-### 2. Ảnh thực tế phong cảnh Việt Nam
-- Mục đích: cung cấp ngữ nghĩa và bố cục
-- Số lượng: 1.306 ảnh
-- Nội dung: danh lam thắng cảnh tại **Việt Nam** trên nhiều vùng miền, khu vực.
-
-➡️ Tổng số ảnh huấn luyện: **1.436 ảnh**
+Tổng số ảnh sử dụng cho huấn luyện là khoảng **1.300 ảnh**, trong đó khoảng **100 ảnh AI-generated** và **1.200 ảnh thực tế**.
 
 ---
-## Data Processing 
 
-Quy trình tiền xử lý được thiết kế nhằm đảm bảo **tính nhất quán về phong cách và chất lượng dữ liệu**:
+### 2. Tiền xử lý dữ liệu
+
+Sau khi thu thập, dữ liệu ảnh được đưa qua các bước tiền xử lý nhằm đảm bảo tính nhất quán và chất lượng cho quá trình huấn luyện:
 
 - Chuẩn hóa kích thước ảnh về cùng độ phân giải
-- Tiền xử lý riêng đối với ảnh AI-generated để đảm bảo sự đồng nhất về phong cách sơn dầu
-- Lọc bỏ ảnh nhiễu hoặc chất lượng thấp
-- Chuẩn hóa định dạng ảnh phù hợp với pipeline huấn luyện Stable Diffusion
+- Tiền xử lý riêng đối với ảnh AI-generated để đảm bảo sự đồng nhất về phong cách tranh sơn dầu
+- Lọc bỏ các ảnh có chất lượng thấp hoặc không phù hợp
+- Chuẩn hóa định dạng dữ liệu đầu vào tương thích với pipeline huấn luyện Stable Diffusion
 
 ---
 
-## Labeling / Captioning 
+### 3. Gán nhãn (Captioning)
 
-- Mỗi ảnh được gán một caption văn bản
-- Sử dụng mô hình **BLIP-2** để tự động sinh caption
-- Caption tập trung mô tả:
-  - Nội dung phong cảnh, địa danh
-  - Các yếu tố nghệ thuật liên quan đến tranh sơn dầu
-- Caption được kiểm soát và chỉnh sửa ở mức cơ bản nhằm phù hợp với mục tiêu huấn luyện
+Mỗi ảnh trong dataset được gán một caption văn bản để phục vụ huấn luyện theo cơ chế text-to-image:
+
+- Sử dụng mô hình **BLIP-2** để tự động sinh caption cho ảnh
+- Caption tập trung mô tả cả **nội dung phong cảnh** và **đặc trưng nghệ thuật** liên quan đến tranh sơn dầu
+- Các caption được kiểm soát và chỉnh sửa ở mức cơ bản nhằm giảm nhiễu và đảm bảo phù hợp với mục tiêu huấn luyện
 
 ---
+
 
 ## Methodology 
 
