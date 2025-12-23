@@ -150,8 +150,35 @@ Các lý do chính để lựa chọn LoRA bao gồm:
 ### Cấu hình huấn luyện
 
 Các thông số huấn luyện chi tiết (learning rate, batch size, số bước huấn luyện, LoRA rank, v.v.) sẽ được cập nhật sau khi hoàn tất quá trình thử nghiệm và đánh giá.
+## ⚙️ Training Configuration
 
----
+### Hyperparameters
+learning_rate: 2.0e-4
+batch_size: 4
+gradient_accumulation_steps: 4
+num_train_epochs: 3
+max_seq_length: 2048
+seed: 42
+
+### LoRA Configuration
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+bias: "none"
+task_type: "CAUSAL_LM"
+
+### Optimization
+optimizer: "adamw_8bit"
+lr_scheduler_type: "cosine"
+warmup_ratio: 0.03
+weight_decay: 0.01
+fp16: true
+gradient_checkpointing: true
 
 ### Hướng dẫn setup và chạy web
 
