@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App outputs / generated files
+outputs/
+backend/outputs/
+
+# Model checkpoints / weights (too large for GitHub)
+backend/checkpoint-*/
+backend/**/*.safetensors
+backend/**/*.bin
+backend/**/*.pt
+
+# Logs
+*.log
