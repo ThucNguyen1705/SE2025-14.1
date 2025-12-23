@@ -150,12 +150,12 @@ Các lý do chính để lựa chọn LoRA bao gồm:
 ### Cấu hình huấn luyện
 
 Các thông số huấn luyện chi tiết (learning rate, batch size, số bước huấn luyện, LoRA rank, v.v.) sẽ được cập nhật sau khi hoàn tất quá trình thử nghiệm và đánh giá.
-### 🖥️ Phần cứng & Môi trường
+# 🖥️ Phần cứng & Môi trường
 * **GPU:** NVIDIA A100 (40GB VRAM)
 * **Framework:** PyTorch 2.1 + CUDA 11.8
 * **Precision:** `bf16` (Brain Float 16) - Giúp giảm bộ nhớ mà không mất độ chính xác.
 
-### 📊 Hyperparameters
+# 📊 Hyperparameters
 * **Epochs:** `3`
 * **Batch Size:** `4` (per device)
 * **Gradient Accumulation:** `4` (Effective batch size = 16)
@@ -163,12 +163,12 @@ Các thông số huấn luyện chi tiết (learning rate, batch size, số bư�
 * **LR Scheduler:** `Cosine` (với 100 warmup steps)
 * **Optimizer:** `AdamW (8-bit)`
 
-### 🛠️ Cấu hình LoRA (Adapter)
+# 🛠️ Cấu hình LoRA (Adapter)
 * **Rank (r):** `16`
 * **Alpha:** `32` (Scaling factor = 2x Rank)
 * **Dropout:** `0.05`
 * **Target Modules:** `q_proj`, `v_proj`, `k_proj`, `o_proj`
-### Hướng dẫn setup và chạy web
+# Hướng dẫn setup và chạy web
 Để chạy dự án, bạn cần mở 2 cửa sổ Terminal: một cho Backend và một cho Frontend.
 
 Bước 1: Di chuyển vào thư mục backend**
