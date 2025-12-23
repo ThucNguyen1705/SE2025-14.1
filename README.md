@@ -181,6 +181,59 @@ fp16: true
 gradient_checkpointing: true
 
 ### Hướng dẫn setup và chạy web
+### Hướng dẫn setup và chạy web
+Để chạy dự án, bạn cần mở 2 cửa sổ Terminal: một cho Backend và một cho Frontend.
+
+**Bước 1: Di chuyển vào thư mục backend**
+```bash
+cd backend
+Bước 2: Tạo và kích hoạt môi trường ảo
+
+Bash
+
+# Tạo môi trường (Chỉ chạy 1 lần duy nhất)
+python -m venv .venv
+
+# Kích hoạt môi trường (Bắt buộc mỗi lần chạy)
+.\.venv\Scripts\activate
+(Khi thấy (.venv) màu xanh ở đầu dòng là thành công)
+
+Bước 3: Cài đặt thư viện (Chạy lần lượt)
+
+Bash
+
+# 1. Cài PyTorch hỗ trợ GPU (Quan trọng: phải đúng phiên bản CUDA)
+pip install torch torchvision torchaudio --index-url [https://download.pytorch.org/whl/cu121](https://download.pytorch.org/whl/cu121)
+
+# 2. Cài các thư viện xử lý AI và Web
+pip install fastapi uvicorn requests python-multipart deep-translator diffusers transformers accelerate safetensors peft
+Bước 4: Khởi động Server
+
+Bash
+
+uvicorn main:app --reload --host 127.0.0.1 --port 5000
+Server sẽ chạy tại: http://127.0.0.1:5000
+
+Phần 2: Frontend (Giao diện React)
+Bước 1: Di chuyển vào thư mục frontend (Mở terminal mới)
+
+Bash
+
+cd frontend
+Bước 2: Cài đặt thư viện Node
+
+Bash
+
+npm install
+Bước 3: Khởi động Web
+
+Bash
+
+npm run dev
+
+
+## Demo
+
 
 
 ## Demo
