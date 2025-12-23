@@ -61,22 +61,19 @@ Mô hình được huấn luyện để sinh ảnh từ **mô tả văn bản ti
 
 Dữ liệu huấn luyện được xây dựng theo **hai nhóm mục tiêu rõ ràng**:
 
-### 1. Ảnh sinh bởi AI (AI-generated images)
-- Mục đích: cung cấp **thông tin về phong cách tranh sơn dầu**
-- Số lượng: ~100 ảnh
-- Nội dung: tranh sơn dầu phong cảnh
-- Vai trò: giúp mô hình nhận diện texture, nét cọ và bảng màu đặc trưng
+### 1. Ảnh sinh bởi AI
+- Mục đích: cung cấp thông tin về phong cách tranh sơn dầu
+- Số lượng: 130 ảnh
+- Vai trò: học texture, nét cọ và bảng màu
 
 ### 2. Ảnh thực tế phong cảnh Việt Nam
-- Mục đích: cung cấp **thông tin ngữ nghĩa và bố cục**
-- Số lượng: ~1.200 ảnh
-- Nội dung: danh lam thắng cảnh, địa danh, môi trường tự nhiên trên khắp **63 tỉnh thành Việt Nam**
-- Vai trò: giúp mô hình học đặc trưng không gian và bối cảnh Việt Nam
+- Mục đích: cung cấp ngữ nghĩa và bố cục
+- Số lượng: 1.306 ảnh
+- Nội dung: danh lam thắng cảnh tại **Việt Nam** trên nhiều vùng miền, khu vực.
 
-➡️ **Tổng số ảnh sử dụng để huấn luyện: ~1.300 ảnh**
+➡️ Tổng số ảnh huấn luyện: **1.436 ảnh**
 
 ---
-
 ## Data Processing (Tiền xử lý dữ liệu)
 
 Quy trình tiền xử lý được thiết kế nhằm đảm bảo **tính nhất quán về phong cách và chất lượng dữ liệu**:
