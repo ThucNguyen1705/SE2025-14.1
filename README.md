@@ -30,37 +30,8 @@ Mô hình được huấn luyện trên bộ dữ liệu kết hợp giữa ản
 ---
 
 ## Goals (Mục tiêu)
-Phong cách hình ảnh mà mô hình hướng tới là **tranh sơn dầu mang tính hội họa**, ưu tiên cảm xúc và biểu đạt nghệ thuật thay vì tái hiện chân thực tuyệt đối như ảnh chụp.
+Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang tính hội họa, trong đó nét cọ được thể hiện rõ ràng với texture đặc trưng của sơn dầu, màu sắc hài hòa thiên về tông ấm và ánh sáng mang tính cảm xúc thay vì tái hiện chân thực như ảnh chụp. Chi tiết trong ảnh được giản lược có chủ đích nhằm nhấn mạnh bố cục tổng thể và cảm giác không gian, cho phép sai lệch nhỏ về hình học để giữ tính nghệ thuật. Phong cách này được duy trì nhất quán giữa các ảnh sinh ra, ngay cả khi bối cảnh thay đổi, đồng thời được kết hợp chặt chẽ với nội dung phong cảnh và không gian văn hóa Việt Nam nhằm tạo ra các tác phẩm tranh sơn dầu mang bản sắc Việt.
 
-Các đặc trưng phong cách chính bao gồm:
-
-### 1. Nét cọ và texture
-- Nét cọ rõ ràng, có chiều hướng và độ dày đặc trưng
-- Bề mặt tranh thể hiện **texture sơn dầu**, tạo cảm giác lớp sơn chồng lên nhau
-- Tránh bề mặt quá mịn hoặc mang cảm giác “digital”
-
-### 2. Màu sắc và ánh sáng
-- Bảng màu hài hòa, thiên về tông ấm
-- Màu sắc mang tính hội họa, không quá bão hòa
-- Ánh sáng được xử lý theo hướng cảm xúc, không thuần vật lý như ảnh chụp
-
-### 3. Mức độ giản lược và trừu tượng
-- Chi tiết được giản lược có chủ đích
-- Ưu tiên bố cục tổng thể và cảm giác không gian
-- Cho phép sai lệch nhỏ về hình học để giữ tính nghệ thuật
-
-### 4. Tính nhất quán phong cách
-- Phong cách tranh sơn dầu được duy trì ổn định giữa các ảnh sinh ra
-- Khi thay đổi bối cảnh (làng quê, núi rừng, sông nước…), phong cách không bị phá vỡ
-- Hạn chế hiện tượng trôi style giữa các prompt khác nhau
-
-### 5. Gắn kết phong cách với nội dung Việt Nam
-- Phong cách hội họa được kết hợp chặt chẽ với:
-  - Phong cảnh tự nhiên Việt Nam
-  - Địa danh và không gian văn hóa đặc trưng
-- Mục tiêu không chỉ là tạo tranh sơn dầu đẹp, mà là **tranh sơn dầu mang bản sắc Việt Nam**
-
-Thông qua việc huấn luyện trên tập dữ liệu kết hợp giữa **ảnh sinh bởi AI (định hướng phong cách)** và **ảnh thực tế phong cảnh Việt Nam (định hướng nội dung)**, mô hình đạt được khả năng sinh ảnh **nhất quán về phong cách nhưng đa dạng về bối cảnh**.
 
 ## Objectives (Mục tiêu cụ thể)
 
