@@ -168,7 +168,9 @@ Các thông số huấn luyện chi tiết (learning rate, batch size, số bư�
 * **Alpha:** `32` (Scaling factor = 2x Rank)
 * **Dropout:** `0.05`
 * **Target Modules:** `q_proj`, `v_proj`, `k_proj`, `o_proj`
-* **Link checkpoint Huấn luyện:** [Truy cập Kaggle Model](https://www.kaggle.com/models/nguyendangthuc11/check-point-stablediffusion)
+
+#Check-point huấn luyện sử dụng
+**Link checkpoint Huấn luyện:** [Truy cập Kaggle Model](https://www.kaggle.com/models/nguyendangthuc11/check-point-stablediffusion)
 
 ### Hướng dẫn setup và chạy web
 Để chạy dự án, bạn cần mở 2 cửa sổ Terminal: một cho Backend và một cho Frontend.
