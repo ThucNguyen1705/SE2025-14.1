@@ -16,14 +16,17 @@
 
 ## Overview (Tổng quan)
 
-Vietnamese Oil Painting Generator là dự án sinh ảnh **Text-to-Image** dựa trên Stable Diffusion, được fine-tune bằng phương pháp **LoRA**, nhằm tạo ra các hình ảnh **phong cách tranh sơn dầu** lấy cảm hứng từ **phong cảnh, địa danh và không gian văn hóa Việt Nam**.
+Vietnamese Oil Painting Generator là dự án sinh ảnh Text-to-Image dựa trên mô hình Stable Diffusion, được fine-tune bằng phương pháp LoRA, với mục tiêu tạo ra các hình ảnh mang phong cách tranh sơn dầu gắn liền với phong cảnh, địa danh và không gian văn hóa Việt Nam.
 
-Dự án hướng tới việc giải quyết đồng thời hai bài toán:
-1. Giúp mô hình học được **phong cách hội họa tranh sơn dầu**
-2. Giữ được **ngữ nghĩa và đặc trưng thị giác của phong cảnh Việt Nam**
+Dự án được xây dựng từ nhận định rằng các mô hình sinh ảnh phổ biến hiện nay tuy có khả năng tạo ảnh nghệ thuật tốt, nhưng thường chưa thể hiện rõ bản sắc thị giác của Việt Nam, đặc biệt trong các phong cách hội họa truyền thống như tranh sơn dầu. Do đó, dự án tập trung vào việc giúp mô hình đồng thời học được:
 
-Mô hình được huấn luyện để sinh ảnh từ **mô tả văn bản tiếng Việt**, phục vụ các mục đích nghiên cứu, sáng tạo nội dung và minh họa nghệ thuật.
+Phong cách nghệ thuật (nét cọ, texture, màu sắc đặc trưng của tranh sơn dầu)
 
+Ngữ nghĩa nội dung (bố cục, cảnh quan và đặc trưng không gian Việt Nam)
+
+Mô hình được huấn luyện trên bộ dữ liệu kết hợp giữa ảnh sinh bởi AI (để định hình phong cách) và ảnh thực tế phong cảnh Việt Nam (để học nội dung), từ đó đạt được khả năng sinh ảnh nhất quán về phong cách nhưng đa dạng về bối cảnh.
+
+Kết quả của dự án là một mô hình fine-tune nhẹ, dễ triển khai, có khả năng sinh ảnh từ mô tả văn bản tiếng Việt, phục vụ cho mục đích nghiên cứu, trình diễn demo và mở rộng sang các ứng dụng sáng tạo nội dung trong tương lai.
 ---
 
 ## Goals (Mục tiêu)
