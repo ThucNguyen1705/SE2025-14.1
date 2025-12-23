@@ -150,7 +150,7 @@ Các lý do chính để lựa chọn LoRA bao gồm:
 ### Cấu hình huấn luyện
 
 Các thông số huấn luyện chi tiết (learning rate, batch size, số bước huấn luyện, LoRA rank, v.v.) sẽ được cập nhật sau khi hoàn tất quá trình thử nghiệm và đánh giá.
-## ⚙️ Training Configuration
+##  Training Configuration
 
 ### Hyperparameters
 learning_rate: 2.0e-4
