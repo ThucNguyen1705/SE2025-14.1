@@ -185,7 +185,6 @@ gradient_checkpointing: true
 Để chạy dự án, bạn cần mở 2 cửa sổ Terminal: một cho Backend và một cho Frontend.
 
 **Bước 1: Di chuyển vào thư mục backend**
-```bash
 cd backend
 Bước 2: Tạo và kích hoạt môi trường ảo
 
