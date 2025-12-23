@@ -22,7 +22,7 @@ Dự án hướng tới việc giải quyết đồng thời hai bài toán:
 1. Giúp mô hình học được **phong cách hội họa tranh sơn dầu**
 2. Giữ được **ngữ nghĩa và đặc trưng thị giác của phong cảnh Việt Nam**
 
-Mô hình được huấn luyện để sinh ảnh từ **mô tả văn bản tiếng Việt**, phục vụ nghiên cứu và trình diễn demo.
+Mô hình được huấn luyện để sinh ảnh từ **mô tả văn bản tiếng Việt**, phục vụ các mục đích nghiên cứu, sáng tạo nội dung và minh họa nghệ thuật.
 
 ---
 
@@ -31,8 +31,8 @@ Mô hình được huấn luyện để sinh ảnh từ **mô tả văn bản ti
 - Học được đặc trưng thị giác của tranh sơn dầu (nét cọ, texture, bảng màu)
 - Duy trì tính nhất quán phong cách trên nhiều bối cảnh khác nhau
 - Biểu diễn chính xác nội dung phong cảnh và địa danh Việt Nam
-- Fine-tune mô hình nhẹ, hiệu quả bằng LoRA
-- Triển khai mô hình trên giao diện web demo để người dùng tương tác
+- Xây dựng mô hình fine-tune nhẹ, hiệu quả bằng LoRA
+- Đảm bảo pipeline huấn luyện có thể mở rộng và tái sử dụng
 
 ---
 
@@ -43,7 +43,6 @@ Mô hình được huấn luyện để sinh ảnh từ **mô tả văn bản ti
 - Gán nhãn (caption) tự động cho ảnh
 - Thiết lập môi trường huấn luyện
 - Fine-tune Stable Diffusion bằng LoRA
-- Triển khai mô hình lên giao diện web demo
 - Đánh giá kết quả sinh ảnh theo hướng định tính
 
 ---
@@ -53,106 +52,101 @@ Mô hình được huấn luyện để sinh ảnh từ **mô tả văn bản ti
 - Bài toán: Text-to-Image
 - Miền nội dung: phong cảnh, địa danh, môi trường Việt Nam
 - Phong cách: tranh sơn dầu
-- Không tập trung vào ảnh chân dung
-- Không thực hiện full fine-tune toàn bộ mô hình
+- Không tập trung vào ảnh chân dung hoặc khuôn mặt người
+- Không thực hiện full fine-tune toàn bộ mô hình gốc
 
 ---
 
 ## Dataset / Inputs (Dữ liệu đầu vào)
 
-Dữ liệu huấn luyện gồm hai nhóm chính:
+Dữ liệu huấn luyện được xây dựng theo **hai nhóm mục tiêu rõ ràng**:
 
-### 1. Ảnh sinh bởi AI
-- Mục đích: cung cấp thông tin về phong cách tranh sơn dầu
+### 1. Ảnh sinh bởi AI (AI-generated images)
+- Mục đích: cung cấp **thông tin về phong cách tranh sơn dầu**
 - Số lượng: ~100 ảnh
-- Vai trò: học texture, nét cọ và bảng màu
+- Nội dung: tranh sơn dầu phong cảnh
+- Vai trò: giúp mô hình nhận diện texture, nét cọ và bảng màu đặc trưng
 
 ### 2. Ảnh thực tế phong cảnh Việt Nam
-- Mục đích: cung cấp ngữ nghĩa và bố cục
+- Mục đích: cung cấp **thông tin ngữ nghĩa và bố cục**
 - Số lượng: ~1.200 ảnh
-- Nội dung: danh lam thắng cảnh tại **63 tỉnh thành Việt Nam**
+- Nội dung: danh lam thắng cảnh, địa danh, môi trường tự nhiên trên khắp **63 tỉnh thành Việt Nam**
+- Vai trò: giúp mô hình học đặc trưng không gian và bối cảnh Việt Nam
 
-➡️ Tổng số ảnh huấn luyện: **~1.300 ảnh**
+➡️ **Tổng số ảnh sử dụng để huấn luyện: ~1.300 ảnh**
 
 ---
 
 ## Data Processing (Tiền xử lý dữ liệu)
 
-- Chuẩn hóa kích thước ảnh
-- Tiền xử lý riêng ảnh AI-generated để thống nhất phong cách
-- Lọc ảnh chất lượng thấp
-- Chuẩn hóa dữ liệu đầu vào cho Stable Diffusion
+Quy trình tiền xử lý được thiết kế nhằm đảm bảo **tính nhất quán về phong cách và chất lượng dữ liệu**:
+
+- Chuẩn hóa kích thước ảnh về cùng độ phân giải
+- Tiền xử lý riêng đối với ảnh AI-generated để đảm bảo sự đồng nhất về phong cách sơn dầu
+- Lọc bỏ ảnh nhiễu hoặc chất lượng thấp
+- Chuẩn hóa định dạng ảnh phù hợp với pipeline huấn luyện Stable Diffusion
 
 ---
 
 ## Labeling / Captioning (Gán nhãn)
 
-- Gán caption văn bản cho từng ảnh
-- Sử dụng **BLIP-2** để tự động sinh caption
-- Caption mô tả:
-  - Nội dung phong cảnh
-  - Đặc trưng tranh sơn dầu
-- Caption được kiểm soát ở mức cơ bản
+- Mỗi ảnh được gán một caption văn bản
+- Sử dụng mô hình **BLIP-2** để tự động sinh caption
+- Caption tập trung mô tả:
+  - Nội dung phong cảnh, địa danh
+  - Các yếu tố nghệ thuật liên quan đến tranh sơn dầu
+- Caption được kiểm soát và chỉnh sửa ở mức cơ bản nhằm phù hợp với mục tiêu huấn luyện
 
 ---
 
 ## Methodology (Phương pháp)
 
-1. Thu thập dữ liệu
-2. Tiền xử lý và chuẩn hóa ảnh
-3. Gán nhãn bằng BLIP-2
+Quy trình tổng thể của dự án bao gồm:
+
+1. Thu thập dữ liệu (ảnh AI sinh + ảnh thực tế Việt Nam)
+2. Tiền xử lý và chuẩn hóa dữ liệu
+3. Gán nhãn tự động bằng BLIP-2
 4. Thiết lập môi trường huấn luyện
 5. Fine-tune Stable Diffusion bằng LoRA
-6. Triển khai mô hình lên web demo
-7. Đánh giá kết quả định tính
+6. Sinh ảnh và đánh giá kết quả định tính
 
 ---
 
 ## Training (Huấn luyện)
 
-- Phương pháp: **LoRA (Low-Rank Adaptation)**
+- Phương pháp fine-tune: **LoRA (Low-Rank Adaptation)**
 - Framework: Stable Diffusion
 
 ### Training Configuration
-*(Sẽ cập nhật sau)*
+*(Thông số chi tiết sẽ được cập nhật sau)*
 
 - Learning rate: TBD  
 - Batch size: TBD  
-- Steps / epochs: TBD  
+- Số bước / epochs: TBD  
 - LoRA rank: TBD  
 
 ### Evaluation Metrics
-*(Sẽ bổ sung sau)*
-
----
-
-## Web Demo (Triển khai giao diện web)
-
-Mô hình sau khi fine-tune được triển khai dưới dạng **giao diện web demo**, cho phép người dùng tương tác trực tiếp.
-
-### Chức năng chính
-- Nhập **prompt văn bản** (hỗ trợ tiếng Việt)
-- Tùy chỉnh một số tham số sinh ảnh cơ bản
-- Hiển thị kết quả sinh ảnh theo thời gian thực
-- Lưu và tải ảnh kết quả
-
-### Mục đích của web demo
-- Trình diễn trực quan khả năng của mô hình
-- Hỗ trợ đánh giá định tính
-- Tạo nền tảng mở rộng cho ứng dụng thực tế
-
-> 📌 *Có thể bổ sung link demo hoặc ảnh chụp giao diện web tại đây trong các phiên bản sau.*
+*(Các metric đánh giá sẽ được bổ sung trong giai đoạn tiếp theo)*
 
 ---
 
 ## Results & Analysis (Kết quả và phân tích)
 
-Kết quả sinh ảnh cho thấy:
+Các kết quả sinh ảnh cho thấy:
 
-- Phong cách tranh sơn dầu **ổn định và nhất quán**
-- Giữ tốt ngữ nghĩa phong cảnh Việt Nam
-- Tổng quát tốt trên nhiều bối cảnh khác nhau
-- Pipeline huấn luyện và inference hoạt động ổn định
+- **Phong cách tranh sơn dầu được học một cách nhất quán**:
+  - Nét cọ rõ, dày và có chiều sâu
+  - Texture bề mặt tranh ổn định giữa các ảnh
+  - Màu sắc mang tính hội họa, không mang cảm giác ảnh chụp
+
+- **Khả năng tổng quát tốt trên nhiều bối cảnh**:
+  - Phong cảnh nông thôn, làng quê
+  - Ruộng bậc thang, sông nước, núi đá vôi
+  - Không gian văn hóa và sinh hoạt Việt Nam
+
+- **Giữ ngữ nghĩa tốt so với prompt đầu vào**:
+  - Bố cục tiền cảnh – trung cảnh – hậu cảnh rõ ràng
+  - Các yếu tố đặc trưng Việt Nam được thể hiện chính xác
 
 ---
 
@@ -161,11 +155,10 @@ Kết quả sinh ảnh cho thấy:
 - [x] Thu thập dữ liệu
 - [x] Tiền xử lý dữ liệu
 - [x] Gán nhãn ảnh
-- [x] Fine-tune LoRA
-- [x] Triển khai web demo
+- [x] Fine-tune LoRA ban đầu
 - [ ] Tinh chỉnh siêu tham số
 - [ ] Đánh giá bằng metric
-- [ ] Hoàn thiện tài liệu
+- [ ] Hoàn thiện demo và tài liệu
 
 ---
 
