@@ -67,7 +67,7 @@ Phong cách hình ảnh mà mô hình hướng tới là tranh sơn dầu mang t
 │  Web Demo          │
 └────────────────────┘
 
-
+```text
 ---
 ## Dataset 
 
