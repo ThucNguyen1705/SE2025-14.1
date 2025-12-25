@@ -99,7 +99,7 @@ Mỗi ảnh trong dataset được gán một caption văn bản để phục v�
 - Caption tập trung mô tả cả **nội dung phong cảnh** và **đặc trưng nghệ thuật** liên quan đến tranh sơn dầu
 - Các caption được kiểm soát và chỉnh sửa ở mức cơ bản nhằm giảm nhiễu và đảm bảo phù hợp với mục tiêu huấn luyện
 
-## 📊 Thống kê Dữ liệu (Analytics)
+## Thống kê Dữ liệu (Analytics)
 
 Dưới đây là các biểu đồ phân tích sự phân bố của dữ liệu hình ảnh và chú thích (caption) trong tập dữ liệu.
 
